@@ -1,0 +1,19 @@
+{
+  "_notice": "RESTRICTED DOUBLE-BLIND METADATA. Track 2 reviewers must NEVER read this file.",
+  "schema_version": "1.0.0",
+  "run_id": "run-20261130-fb5943",
+  "branch_name": "gen/run-20261130-fb5943",
+  "model_name": "GPT-6",
+  "model_family": "gpt",
+  "model_version_or_id": "GPT-6",
+  "provider": "OpenAI",
+  "execution_mode": "raw-agent-no-skills",
+  "parameters": {
+    "reasoning_effort": "unknown",
+    "temperature": "unknown",
+    "top_p": "unknown",
+    "max_tokens": "unknown"
+  },
+  "recorded_utc": "2026-11-30T06:18:59.886618+00:00",
+  "notes": "GPT-6 is the model identity disclosed by the runtime. The exact deployment identifier, reasoning effort, and sampling settings were not exposed."
+}

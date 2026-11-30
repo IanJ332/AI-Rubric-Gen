@@ -1,0 +1,188 @@
+{
+  "schema_version": "1.0.0",
+  "track": "generation",
+  "course": "Harvard CS50x 2026 Problem Set 6",
+  "prompt_version": "track1-cs50x-2026-v1",
+  "run_id": "run-20261130-fb5943",
+  "created_utc": "2026-11-30T06:14:22.950146+00:00",
+  "condition_count": 16,
+  "conditions": [
+    {
+      "cell_key": "mario-more.spec-only.points",
+      "assignment": "mario-more",
+      "reference_context": "spec-only",
+      "rubric_format": "points",
+      "prompt_file": "prompts/mario-more.spec-only.points.txt",
+      "prompt_sha256": "470b54c45f9b6d461c04f6310178ed5be3a08d4939fa5ad2b9f0093dc57db5f2",
+      "rubric_file": "rubrics/mario-more.spec-only.points.md",
+      "rubric_sha256": "b43c8713f8bcd88fedbaebe3dbcadf5198a2c91fe9b7b507432bda3c49eedfb6",
+      "status": "completed"
+    },
+    {
+      "cell_key": "mario-more.spec-only.levels",
+      "assignment": "mario-more",
+      "reference_context": "spec-only",
+      "rubric_format": "levels",
+      "prompt_file": "prompts/mario-more.spec-only.levels.txt",
+      "prompt_sha256": "f45be9f8429d2bdcd457fd1e825f7b186485c1905c4e2354ec6d347e1814c395",
+      "rubric_file": "rubrics/mario-more.spec-only.levels.md",
+      "rubric_sha256": "5ddf05e2a02946994d177774b713a7be29199b282967238d7028fffa179c0576",
+      "status": "completed"
+    },
+    {
+      "cell_key": "mario-more.spec-reference.points",
+      "assignment": "mario-more",
+      "reference_context": "spec-reference",
+      "rubric_format": "points",
+      "prompt_file": "prompts/mario-more.spec-reference.points.txt",
+      "prompt_sha256": "09db33d9cdcef03d4444249f7dbebaf8d7994535b094242f51476073db5f8a64",
+      "rubric_file": "rubrics/mario-more.spec-reference.points.md",
+      "rubric_sha256": "440bf66a0fff7a0ea72a28061cd681abefbf3905740085961346dc30d6990cf9",
+      "status": "completed"
+    },
+    {
+      "cell_key": "mario-more.spec-reference.levels",
+      "assignment": "mario-more",
+      "reference_context": "spec-reference",
+      "rubric_format": "levels",
+      "prompt_file": "prompts/mario-more.spec-reference.levels.txt",
+      "prompt_sha256": "ff2c7fd649feb67e4ea348cc99885bf29b389ed6d26629debe9ff2550b231efa",
+      "rubric_file": "rubrics/mario-more.spec-reference.levels.md",
+      "rubric_sha256": "e11400f92aeed0272803f8f980ad06bf48ef09e35ff795d93bfdc0550f22118a",
+      "status": "completed"
+    },
+    {
+      "cell_key": "cash.spec-only.points",
+      "assignment": "cash",
+      "reference_context": "spec-only",
+      "rubric_format": "points",
+      "prompt_file": "prompts/cash.spec-only.points.txt",
+      "prompt_sha256": "ce5517a40ba26747ded04a494dad785996537161873fc4e6e95113f8fab524bd",
+      "rubric_file": "rubrics/cash.spec-only.points.md",
+      "rubric_sha256": "7e04eb2ab86ffbf9b15a9c69ef7388ed2fb2984b5a971c1645a4409836ad791c",
+      "status": "completed"
+    },
+    {
+      "cell_key": "cash.spec-only.levels",
+      "assignment": "cash",
+      "reference_context": "spec-only",
+      "rubric_format": "levels",
+      "prompt_file": "prompts/cash.spec-only.levels.txt",
+      "prompt_sha256": "f07406b1168f7dda27d9a620d800e570688f7214638585e990c6884df2843550",
+      "rubric_file": "rubrics/cash.spec-only.levels.md",
+      "rubric_sha256": "bb491516c05fe17c6d4082bcc0ce9bad2dbc9c62818b3dbd510419f3ad2ff101",
+      "status": "completed"
+    },
+    {
+      "cell_key": "cash.spec-reference.points",
+      "assignment": "cash",
+      "reference_context": "spec-reference",
+      "rubric_format": "points",
+      "prompt_file": "prompts/cash.spec-reference.points.txt",
+      "prompt_sha256": "a5472f6f41b0ff01a601d44ec03400a9e3a432f28dcebf42986ee8341bb55dd9",
+      "rubric_file": "rubrics/cash.spec-reference.points.md",
+      "rubric_sha256": "f370149150e6bde763b3e7a57d03ad0a5d1758368a57a7c9232bbb0b38d8eb3d",
+      "status": "completed"
+    },
+    {
+      "cell_key": "cash.spec-reference.levels",
+      "assignment": "cash",
+      "reference_context": "spec-reference",
+      "rubric_format": "levels",
+      "prompt_file": "prompts/cash.spec-reference.levels.txt",
+      "prompt_sha256": "f2cd719750cc894b295d1d503c0efbdb0c4ce38e68485b5a353568cb5366f6b6",
+      "rubric_file": "rubrics/cash.spec-reference.levels.md",
+      "rubric_sha256": "548594578d0768b148c794f90530c8627a5ed397dbb240f9579e209ccee0372e",
+      "status": "completed"
+    },
+    {
+      "cell_key": "readability.spec-only.points",
+      "assignment": "readability",
+      "reference_context": "spec-only",
+      "rubric_format": "points",
+      "prompt_file": "prompts/readability.spec-only.points.txt",
+      "prompt_sha256": "d12c460f22cda7daedcf65b38a5136ce85ab12843e9a3bed83c23c574c51fefe",
+      "rubric_file": "rubrics/readability.spec-only.points.md",
+      "rubric_sha256": "dcb8240aeef469237370274c1f83ded66551cceff7d35977ec9d3b4e33fa42da",
+      "status": "completed"
+    },
+    {
+      "cell_key": "readability.spec-only.levels",
+      "assignment": "readability",
+      "reference_context": "spec-only",
+      "rubric_format": "levels",
+      "prompt_file": "prompts/readability.spec-only.levels.txt",
+      "prompt_sha256": "f10218f6a1a1e228f36473391dd15b3f4f56be61103091dbc25afdfb0b25a941",
+      "rubric_file": "rubrics/readability.spec-only.levels.md",
+      "rubric_sha256": "592b91828b67e4cc801126b4f063ad08075dd5529700b16dd8fa18a22caeea2e",
+      "status": "completed"
+    },
+    {
+      "cell_key": "readability.spec-reference.points",
+      "assignment": "readability",
+      "reference_context": "spec-reference",
+      "rubric_format": "points",
+      "prompt_file": "prompts/readability.spec-reference.points.txt",
+      "prompt_sha256": "0817ef9b4c801bac5daaef5690c642d8bb11ed84f5bbf61e81953170e1df78f4",
+      "rubric_file": "rubrics/readability.spec-reference.points.md",
+      "rubric_sha256": "9e6092cada89a075fc0c6b5ab8dc78c55896e3c8b9c50eaf8ad6c155d3836a79",
+      "status": "completed"
+    },
+    {
+      "cell_key": "readability.spec-reference.levels",
+      "assignment": "readability",
+      "reference_context": "spec-reference",
+      "rubric_format": "levels",
+      "prompt_file": "prompts/readability.spec-reference.levels.txt",
+      "prompt_sha256": "71d169755f90f44ab923179a2617f8e162e4681c28f57ef1f823920728b70707",
+      "rubric_file": "rubrics/readability.spec-reference.levels.md",
+      "rubric_sha256": "74287a055cb487ae63650d15735c1c04cd414e8ec711c4f97222662d79b73566",
+      "status": "completed"
+    },
+    {
+      "cell_key": "dna.spec-only.points",
+      "assignment": "dna",
+      "reference_context": "spec-only",
+      "rubric_format": "points",
+      "prompt_file": "prompts/dna.spec-only.points.txt",
+      "prompt_sha256": "67d82998ed5eaea5ff8506452965a103dc68fd96d1c6c1ae561819bab65c52aa",
+      "rubric_file": "rubrics/dna.spec-only.points.md",
+      "rubric_sha256": "fc99ba053bad92bacfc03168f6dcf58b94341054db6810b28c5c297cd794617e",
+      "status": "completed"
+    },
+    {
+      "cell_key": "dna.spec-only.levels",
+      "assignment": "dna",
+      "reference_context": "spec-only",
+      "rubric_format": "levels",
+      "prompt_file": "prompts/dna.spec-only.levels.txt",
+      "prompt_sha256": "e2f0377e0b1167f77868261595acfd4938e924f5bad7b59af9b266f2709d0640",
+      "rubric_file": "rubrics/dna.spec-only.levels.md",
+      "rubric_sha256": "aca52e127a0f9bd9761bd0a73ed277b76838b674bd9b5f479b538f832ef4466b",
+      "status": "completed"
+    },
+    {
+      "cell_key": "dna.spec-reference.points",
+      "assignment": "dna",
+      "reference_context": "spec-reference",
+      "rubric_format": "points",
+      "prompt_file": "prompts/dna.spec-reference.points.txt",
+      "prompt_sha256": "5349b6035a8801619eb0f7d24710e6af08f436fb5fd35ac40fd8e5c52ac0abbe",
+      "rubric_file": "rubrics/dna.spec-reference.points.md",
+      "rubric_sha256": "fa10ac698b3cfce1a471d912c37eb303f2f24d61d216faaa365764424e689544",
+      "status": "completed"
+    },
+    {
+      "cell_key": "dna.spec-reference.levels",
+      "assignment": "dna",
+      "reference_context": "spec-reference",
+      "rubric_format": "levels",
+      "prompt_file": "prompts/dna.spec-reference.levels.txt",
+      "prompt_sha256": "35c7a71170c797a3557c5008a2fd2c10ef12333ed288b33d83f318eee2b9cf28",
+      "rubric_file": "rubrics/dna.spec-reference.levels.md",
+      "rubric_sha256": "762d2e303ca8a09d26879e184156197611ad23e8dacfa0410f35fc800fbf2784",
+      "status": "completed"
+    }
+  ],
+  "finalized_utc": "2026-11-30T06:19:33.827286+00:00"
+}

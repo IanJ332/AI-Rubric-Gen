@@ -1,0 +1,11 @@
+# Cash · Analytic rubric
+
+Assign one level per row using source inspection and program runs. Judge the numerical answer separately from its printed format. Any computation that satisfies the specification earns the same level.
+
+| Criterion | Meets Expectations | Partially Meets Expectations | Does Not Meet Expectations | Feedback guidance |
+|---|---|---|---|---|
+| Submission and input acquisition | Python source is at `sentimental-cash/cash.py` and uses the CS50 Library's `get_float` to ask for change owed. | Python program asks for change owed, but misses the required path or uses a different input API. | No usable Python input path for the amount. | Place the program at the specified path and obtain the amount with `get_float`. |
+| Repeated validation | Discards every negative amount and proceeds once the user enters zero or a positive amount. | Shows evidence of validation but accepts some negatives, rejects zero, or stops before a valid entry after repeated negatives. | Takes the initial value without checking whether it is negative, or cannot accept any valid amount. | Try `-0.01`, `-1`, and then `0` in one run. |
+| Dollar and cent values | Treats `9` and `9.00` as nine dollars and preserves the full cent value of amounts such as `0.29` and `9.75`. | Handles dollars or simple fractions correctly, but loses cents for some valid amounts or applies an inconsistent scale. | Treats all input as cents, discards fractional dollars wholesale, or shows no working representation of the amount. | Trace how much value reaches the coin calculation for `0.29` and `9.75`. |
+| Minimum change | Uses the value of the 25¢, 10¢, 5¢, and 1¢ coins to determine the fewest coins. For example, 40¢ takes 3 coins, 19¢ takes 6, and nothing owed takes 0. | Correct on some amounts, but misses a denomination, leaves some value unaccounted for, or uses more coins than necessary in other cases. | No working calculation of a coin count. | Test exact denominations and mixed amounts, and check that the chosen count is minimal. |
+| Printed result | Uses `print` to emit the integer count followed by a newline on the final line. | A count is identifiable, but is written without `print`, appears in the wrong format or is followed by other output. | No count is printed. | Inspect the last line for a bare integer with its newline. |

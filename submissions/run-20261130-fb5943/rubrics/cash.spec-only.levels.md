@@ -1,0 +1,10 @@
+# Cash · Level-based rubric
+
+Grade each criterion independently. Check the source for the submission location and required input function, then run the program with the example inputs. Accept any computation that produces the required minimum.
+
+| Criterion | Meets Expectations | Partially Meets Expectations | Does Not Meet Expectations | Feedback guidance |
+|---|---|---|---|---|
+| Submission and input | Provides Python code in `sentimental-cash/cash.py` and prompts with the CS50 Library's `get_float`. | The Python program obtains the amount, but the file location or required input function is wrong. | No Python program obtains a change amount from the user. | Check the path and use CS50's `get_float` to ask how much change is owed. |
+| Non-negative validation | Accepts zero and positive amounts, and keeps asking after any number of negative entries. For `-1`, `-0.01`, then `0`, it asks three times and reaches the calculation for zero. | Rejects some invalid values or retries once, but repeated negatives or zero expose a failure. | Uses a negative amount in the calculation or consistently fails to proceed on valid input. | Try two negatives followed by zero, then repeat with a positive amount. |
+| Dollar interpretation and minimum | Interprets input as dollars and computes the minimum using 25¢, 10¢, 5¢, and 1¢ coins. For example, `0.41` yields 4, `9` yields 36, and `0.29` yields 5. | Gives the minimum for some valid values, but a dollar-to-cent conversion error, a missed denomination, or nonminimal change causes other answers to be wrong. | Gives no meaningful coin count or fails even on simple amounts such as `0.25` and `0.01`. | Compare exact-coin amounts and mixed amounts, including cent values susceptible to floating-point error. |
+| Final output | Uses `print` to emit the count as a bare integer followed by a newline on the final output line. | Prints a recognizable count, but uses a different output function or includes final-line text, a decimal representation, trailing output, or no terminating newline. | Prints no discernible count. | Inspect the final line for just the integer and newline. |
