@@ -8,3 +8,5 @@ __pycache__/
 
 # Generated model responses and local reports
 /docs/smoke/
+**/blind_packet/
+evaluation_scores_template.json

@@ -1,0 +1,40 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Restricted Track 1 Model Configuration",
+  "description": "Double-blind restricted metadata stored per Track 1 submission. Track 2 reviewers must NEVER read this file.",
+  "type": "object",
+  "required": [
+    "schema_version",
+    "run_id",
+    "branch_name",
+    "model_name",
+    "model_family",
+    "model_version_or_id",
+    "provider",
+    "execution_mode",
+    "parameters",
+    "recorded_utc"
+  ],
+  "properties": {
+    "_notice": { "type": "string" },
+    "schema_version": { "type": "string" },
+    "run_id": { "type": "string", "pattern": "^[a-z0-9][a-z0-9-]{2,63}$" },
+    "branch_name": { "type": "string" },
+    "model_name": { "type": "string", "minLength": 1 },
+    "model_family": { "type": "string", "minLength": 1 },
+    "model_version_or_id": { "type": "string", "minLength": 1 },
+    "provider": { "type": "string", "minLength": 1 },
+    "execution_mode": { "type": "string", "minLength": 1 },
+    "parameters": {
+      "type": "object",
+      "properties": {
+        "reasoning_effort": {},
+        "temperature": {},
+        "top_p": {},
+        "max_tokens": {}
+      }
+    },
+    "recorded_utc": { "type": "string" },
+    "notes": { "type": "string" }
+  }
+}

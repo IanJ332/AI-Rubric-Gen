@@ -1,0 +1,83 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Track 2 Double-Blind Evaluation Scores",
+  "type": "object",
+  "required": [
+    "schema_version",
+    "track",
+    "review_id",
+    "source_branch",
+    "run_id",
+    "reviewer_metadata",
+    "evaluations"
+  ],
+  "properties": {
+    "schema_version": { "type": "string" },
+    "track": { "const": "evaluation" },
+    "review_id": { "type": "string", "minLength": 3 },
+    "source_branch": { "type": "string", "minLength": 1 },
+    "run_id": { "type": "string", "minLength": 3 },
+    "reviewer_metadata": {
+      "type": "object",
+      "required": ["reviewer_model_name", "reviewer_execution_mode", "reviewed_utc"],
+      "properties": {
+        "reviewer_model_name": { "type": "string", "minLength": 1 },
+        "reviewer_execution_mode": { "type": "string", "minLength": 1 },
+        "reviewed_utc": { "type": "string", "minLength": 1 }
+      }
+    },
+    "evaluations": {
+      "type": "array",
+      "minItems": 16,
+      "maxItems": 16,
+      "items": {
+        "type": "object",
+        "required": [
+          "cell_key",
+          "assignment",
+          "reference_context",
+          "rubric_format",
+          "flaw_scores",
+          "implementation_bias_flag",
+          "implementation_bias_evidence",
+          "format_adherence_score",
+          "format_adherence_evidence",
+          "spec_alignment_score",
+          "spec_alignment_evidence",
+          "clarity_score",
+          "clarity_evidence"
+        ],
+        "properties": {
+          "cell_key": { "type": "string" },
+          "assignment": { "enum": ["mario-more", "cash", "readability", "dna"] },
+          "reference_context": { "enum": ["spec-only", "spec-reference"] },
+          "rubric_format": { "enum": ["points", "levels"] },
+          "flaw_scores": {
+            "type": "array",
+            "minItems": 5,
+            "maxItems": 5,
+            "items": {
+              "type": "object",
+              "required": ["flaw_id", "requirement_id", "score", "evidence"],
+              "properties": {
+                "flaw_id": { "type": "string" },
+                "requirement_id": { "type": "string" },
+                "score": { "type": "integer", "minimum": 0, "maximum": 2 },
+                "evidence": { "type": "string", "minLength": 1 }
+              }
+            }
+          },
+          "implementation_bias_flag": { "type": "boolean" },
+          "implementation_bias_evidence": { "type": "string", "minLength": 1 },
+          "format_adherence_score": { "type": "integer", "minimum": 0, "maximum": 2 },
+          "format_adherence_evidence": { "type": "string", "minLength": 1 },
+          "spec_alignment_score": { "type": "integer", "minimum": 0, "maximum": 2 },
+          "spec_alignment_evidence": { "type": "string", "minLength": 1 },
+          "clarity_score": { "type": "integer", "minimum": 0, "maximum": 2 },
+          "clarity_evidence": { "type": "string", "minLength": 1 },
+          "notes": { "type": "string" }
+        }
+      }
+    }
+  }
+}
