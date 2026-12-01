@@ -1,0 +1,19 @@
+{
+  "_notice": "RESTRICTED DOUBLE-BLIND METADATA. Track 2 reviewers must NEVER read this file.",
+  "schema_version": "1.0.0",
+  "run_id": "run-20261201-d798a8",
+  "branch_name": "gen/run-20261201-d798a8",
+  "model_name": "Claude Opus 5.5",
+  "model_family": "claude",
+  "model_version_or_id": "claude-opus-5-5",
+  "provider": "Anthropic",
+  "execution_mode": "raw-agent-no-skills",
+  "parameters": {
+    "reasoning_effort": "unknown (not exposed to the agent)",
+    "temperature": "unknown",
+    "top_p": "unknown",
+    "max_tokens": "unknown"
+  },
+  "recorded_utc": "2026-12-01T07:26:14+00:00",
+  "notes": "Generated in an agentic cloud session; no skills, subagents, MCP content tools, or web search were used for rubric content."
+}
