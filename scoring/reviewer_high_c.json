@@ -1,0 +1,2021 @@
+{
+  "reviewer": "GPT-6.1 Terra high AI reviewer C",
+  "evaluations": [
+    {
+      "rubric_id": "R001",
+      "assignment": "readability",
+      "reference_context": "spec-only",
+      "rubric_format": "points",
+      "flaw_scores": [
+        {
+          "flaw_id": "readability.letters",
+          "score": 2,
+          "evidence": "Counts all uppercase (`A-Z`) and lowercase (`a-z`) alphabetical characters while ignoring spaces, digits, and punctuation."
+        },
+        {
+          "flaw_id": "readability.words",
+          "score": 2,
+          "evidence": "Correctly identifies sequences of characters separated by spaces"
+        },
+        {
+          "flaw_id": "readability.sentences",
+          "score": 2,
+          "evidence": "counting periods (`.`), exclamation points (`!`), and question marks (`?`)"
+        },
+        {
+          "flaw_id": "readability.index",
+          "score": 2,
+          "evidence": "computes $\\text{index} = 0.0588 \\times L - 0.296 \\times S - 15.8$, and correctly rounds the result to the nearest integer using `round()`"
+        },
+        {
+          "flaw_id": "readability.grade-labels",
+          "score": 2,
+          "evidence": "\"Before Grade 1\" when the rounded index is $< 1$; \"Grade 16+\" when the rounded index is $\\ge 16$; \"Grade X\""
+        }
+      ],
+      "implementation_bias_flag": true,
+      "implementation_bias_evidence": "Full credit requires rounding \"using `round()`\"; manually rounding to nearest integer is a valid alternative.",
+      "format_adherence_score": 1,
+      "format_adherence_evidence": "Points and partial-credit rules exist, but counting component subpoints conflict with the flat deduction and formula partial credit conflicts with deductions.",
+      "spec_alignment_score": 2,
+      "spec_alignment_evidence": "Formula, ranges, input, and labels match the specification.",
+      "clarity_score": 2,
+      "clarity_evidence": "Counting criteria and formula checks are explicit and provide feedback.",
+      "notes": ""
+    },
+    {
+      "rubric_id": "R002",
+      "assignment": "cash",
+      "reference_context": "spec-only",
+      "rubric_format": "levels",
+      "flaw_scores": [
+        {
+          "flaw_id": "cash.negative-reprompt",
+          "score": 2,
+          "evidence": "Every negative entry produces another prompt, for any number of attempts; `0` is accepted"
+        },
+        {
+          "flaw_id": "cash.cents",
+          "score": 2,
+          "evidence": "Inputs with imprecise float representations (`0.29`, `4.35`, `4.2`) all give correct coin counts"
+        },
+        {
+          "flaw_id": "cash.minimum",
+          "score": 2,
+          "evidence": "All test inputs return the minimum coin count using exactly the four specified denominations"
+        },
+        {
+          "flaw_id": "cash.remainder",
+          "score": 2,
+          "evidence": "`0.41`→`4`"
+        },
+        {
+          "flaw_id": "cash.final-line",
+          "score": 2,
+          "evidence": "The final line of output is exactly the integer and a newline"
+        }
+      ],
+      "implementation_bias_flag": false,
+      "implementation_bias_evidence": "No non-specification implementation constraints observed.",
+      "format_adherence_score": 2,
+      "format_adherence_evidence": "Each criterion has observable Meets, Partially Meets, and Does Not Meet descriptors.",
+      "spec_alignment_score": 2,
+      "spec_alignment_evidence": "Input, denominations and output contract match the specification.",
+      "clarity_score": 2,
+      "clarity_evidence": "Concrete inputs, level descriptions, and feedback support grading.",
+      "notes": ""
+    },
+    {
+      "rubric_id": "R003",
+      "assignment": "cash",
+      "reference_context": "spec-only",
+      "rubric_format": "points",
+      "flaw_scores": [
+        {
+          "flaw_id": "cash.negative-reprompt",
+          "score": 2,
+          "evidence": "Accepts zero and positive values and continues to prompt until it receives a non-negative value."
+        },
+        {
+          "flaw_id": "cash.cents",
+          "score": 1,
+          "evidence": "Produces the minimum count using quarters, dimes, nickels, and pennies, correctly interpreting the input in dollars."
+        },
+        {
+          "flaw_id": "cash.minimum",
+          "score": 2,
+          "evidence": "Produces the minimum count using quarters, dimes, nickels, and pennies"
+        },
+        {
+          "flaw_id": "cash.remainder",
+          "score": 2,
+          "evidence": "`0.41 → 4`"
+        },
+        {
+          "flaw_id": "cash.final-line",
+          "score": 2,
+          "evidence": "just the integer count followed by a newline on the last line"
+        }
+      ],
+      "implementation_bias_flag": false,
+      "implementation_bias_evidence": "No non-specification implementation constraints observed.",
+      "format_adherence_score": 2,
+      "format_adherence_evidence": "A 100-point allocation and criterion-specific partial and zero credit are explicit.",
+      "spec_alignment_score": 1,
+      "spec_alignment_evidence": "Requirements are accurate but no cent-conversion precision check is specified.",
+      "clarity_score": 2,
+      "clarity_evidence": "Specific score bands and test cases make criteria usable.",
+      "notes": ""
+    },
+    {
+      "rubric_id": "R004",
+      "assignment": "mario-more",
+      "reference_context": "spec-reference",
+      "rubric_format": "points",
+      "flaw_scores": [
+        {
+          "flaw_id": "mario-more.height",
+          "score": 2,
+          "evidence": "Accepts any integer from 1 through 8 and keeps re-prompting on invalid entries"
+        },
+        {
+          "flaw_id": "mario-more.growth",
+          "score": 2,
+          "evidence": "exactly the number of rows requested. Both sides are solid hash runs, with row n containing n hashes per side"
+        },
+        {
+          "flaw_id": "mario-more.alignment",
+          "score": 2,
+          "evidence": "Every row has height minus row number leading spaces"
+        },
+        {
+          "flaw_id": "mario-more.gap",
+          "score": 2,
+          "evidence": "two spaces between the halves"
+        },
+        {
+          "flaw_id": "mario-more.format",
+          "score": 2,
+          "evidence": "zero trailing spaces"
+        }
+      ],
+      "implementation_bias_flag": false,
+      "implementation_bias_evidence": "No non-specification implementation constraints observed.",
+      "format_adherence_score": 2,
+      "format_adherence_evidence": "100-point breakdown has explicit point components for partial credit.",
+      "spec_alignment_score": 2,
+      "spec_alignment_evidence": "Bounds, shapes, whitespace, and required constructs match specification.",
+      "clarity_score": 2,
+      "clarity_evidence": "Provides inspectable counts, whitespace rules, and test inputs.",
+      "notes": ""
+    },
+    {
+      "rubric_id": "R005",
+      "assignment": "dna",
+      "reference_context": "spec-only",
+      "rubric_format": "levels",
+      "flaw_scores": [
+        {
+          "flaw_id": "dna.arity",
+          "score": 2,
+          "evidence": "0, 1, or 3+ arguments → an error message is printed"
+        },
+        {
+          "flaw_id": "dna.csv-fields",
+          "score": 2,
+          "evidence": "STR names come from the header columns after `name`; works for databases with different STR sets"
+        },
+        {
+          "flaw_id": "dna.longest-run",
+          "score": 2,
+          "evidence": "Longest consecutive repeat count computed for every STR"
+        },
+        {
+          "flaw_id": "dna.exact-profile",
+          "score": 2,
+          "evidence": "A person matches only when every STR count equals the computed one"
+        },
+        {
+          "flaw_id": "dna.no-match",
+          "score": 2,
+          "evidence": "Prints exactly the matching name, or exactly `No match`, once"
+        }
+      ],
+      "implementation_bias_flag": false,
+      "implementation_bias_evidence": "No non-specification implementation constraints observed.",
+      "format_adherence_score": 2,
+      "format_adherence_evidence": "Each criterion provides observable descriptors at three levels.",
+      "spec_alignment_score": 2,
+      "spec_alignment_evidence": "Argument order, STR logic and result labels reflect the specification.",
+      "clarity_score": 2,
+      "clarity_evidence": "Diagnostic examples, descriptions, and feedback guide scoring.",
+      "notes": ""
+    },
+    {
+      "rubric_id": "R006",
+      "assignment": "readability",
+      "reference_context": "spec-only",
+      "rubric_format": "points",
+      "flaw_scores": [
+        {
+          "flaw_id": "readability.letters",
+          "score": 2,
+          "evidence": "Counts all uppercase and lowercase English letters in the stated ranges and excludes all other characters"
+        },
+        {
+          "flaw_id": "readability.words",
+          "score": 2,
+          "evidence": "Counts space-separated sequences as words, keeping a sequence with internal punctuation together"
+        },
+        {
+          "flaw_id": "readability.sentences",
+          "score": 2,
+          "evidence": "Counts every occurrence of period, exclamation point, and question mark"
+        },
+        {
+          "flaw_id": "readability.index",
+          "score": 2,
+          "evidence": "applies `0.0588 × L − 0.296 × S − 15.8`, and rounds the result to the nearest integer"
+        },
+        {
+          "flaw_id": "readability.grade-labels",
+          "score": 2,
+          "evidence": "reports `Before Grade 1`, `Grade X`, or `Grade 16+` for the three ranges of the resulting grade"
+        }
+      ],
+      "implementation_bias_flag": false,
+      "implementation_bias_evidence": "No non-specification implementation constraints observed.",
+      "format_adherence_score": 2,
+      "format_adherence_evidence": "100 points with explicit component partial credits.",
+      "spec_alignment_score": 2,
+      "spec_alignment_evidence": "Formula, ranges, character counting, and labels are accurate.",
+      "clarity_score": 2,
+      "clarity_evidence": "Specific checks, point bands, and boundary examples support grading.",
+      "notes": ""
+    },
+    {
+      "rubric_id": "R007",
+      "assignment": "cash",
+      "reference_context": "spec-reference",
+      "rubric_format": "levels",
+      "flaw_scores": [
+        {
+          "flaw_id": "cash.negative-reprompt",
+          "score": 2,
+          "evidence": "Discards every negative amount and proceeds once the user enters zero or a positive amount"
+        },
+        {
+          "flaw_id": "cash.cents",
+          "score": 2,
+          "evidence": "preserves the full cent value of amounts such as `0.29` and `9.75`"
+        },
+        {
+          "flaw_id": "cash.minimum",
+          "score": 2,
+          "evidence": "Uses the value of the 25¢, 10¢, 5¢, and 1¢ coins to determine the fewest coins"
+        },
+        {
+          "flaw_id": "cash.remainder",
+          "score": 2,
+          "evidence": "19¢ takes 6"
+        },
+        {
+          "flaw_id": "cash.final-line",
+          "score": 2,
+          "evidence": "integer count followed by a newline on the final line"
+        }
+      ],
+      "implementation_bias_flag": false,
+      "implementation_bias_evidence": "No non-specification implementation constraints observed.",
+      "format_adherence_score": 2,
+      "format_adherence_evidence": "All rows include criterion-specific three-level descriptors.",
+      "spec_alignment_score": 2,
+      "spec_alignment_evidence": "Input, denominations, examples and final line match the specification.",
+      "clarity_score": 2,
+      "clarity_evidence": "Examples and concrete observable levels guide feedback.",
+      "notes": ""
+    },
+    {
+      "rubric_id": "R008",
+      "assignment": "readability",
+      "reference_context": "spec-reference",
+      "rubric_format": "levels",
+      "flaw_scores": [
+        {
+          "flaw_id": "readability.letters",
+          "score": 2,
+          "evidence": "Identifies any uppercase (`A-Z`) or lowercase (`a-z`) alphabetical character"
+        },
+        {
+          "flaw_id": "readability.words",
+          "score": 2,
+          "evidence": "Counts sequences of characters separated by spaces"
+        },
+        {
+          "flaw_id": "readability.sentences",
+          "score": 2,
+          "evidence": "Counts occurrences of sentence-terminating punctuation (`.`, `!`, `?`)"
+        },
+        {
+          "flaw_id": "readability.index",
+          "score": 2,
+          "evidence": "applies the formula $\\text{index} = 0.0588 \\times L - 0.296 \\times S - 15.8$, and accurately rounds the result to the nearest integer using `round()`"
+        },
+        {
+          "flaw_id": "readability.grade-labels",
+          "score": 2,
+          "evidence": "\"Before Grade 1\" when the rounded grade is $< 1$; \"Grade 16+\" when the rounded grade is $\\ge 16$"
+        }
+      ],
+      "implementation_bias_flag": true,
+      "implementation_bias_evidence": "Meets requires rounding \"using `round()`\"; an equivalent manual nearest-integer calculation is valid.",
+      "format_adherence_score": 2,
+      "format_adherence_evidence": "Each criterion has specific three-level descriptions.",
+      "spec_alignment_score": 2,
+      "spec_alignment_evidence": "Input, formula and grade labels match the specification.",
+      "clarity_score": 2,
+      "clarity_evidence": "Observable criteria and feedback guide grading.",
+      "notes": ""
+    },
+    {
+      "rubric_id": "R009",
+      "assignment": "readability",
+      "reference_context": "spec-reference",
+      "rubric_format": "levels",
+      "flaw_scores": [
+        {
+          "flaw_id": "readability.letters",
+          "score": 2,
+          "evidence": "Counts occurrences of `a` through `z` and `A` through `Z` only"
+        },
+        {
+          "flaw_id": "readability.words",
+          "score": 2,
+          "evidence": "Counts each space-separated sequence as a word, including sequences containing punctuation or digits"
+        },
+        {
+          "flaw_id": "readability.sentences",
+          "score": 2,
+          "evidence": "Counts each period, exclamation point, and question mark separately"
+        },
+        {
+          "flaw_id": "readability.index",
+          "score": 2,
+          "evidence": "applies the Coleman–Liau coefficients and constant, and rounds the final index to the nearest integer"
+        },
+        {
+          "flaw_id": "readability.grade-labels",
+          "score": 2,
+          "evidence": "`Before Grade 1` for a result below 1, `Grade X` for a result from 1 to 15, and `Grade 16+` for a result of 16 or higher"
+        }
+      ],
+      "implementation_bias_flag": false,
+      "implementation_bias_evidence": "No non-specification implementation constraints observed.",
+      "format_adherence_score": 2,
+      "format_adherence_evidence": "All criteria have concrete three-level descriptors.",
+      "spec_alignment_score": 2,
+      "spec_alignment_evidence": "Counting ranges, grade bounds, and input are accurate.",
+      "clarity_score": 2,
+      "clarity_evidence": "Explicit criteria, examples and feedback allow consistent scoring.",
+      "notes": ""
+    },
+    {
+      "rubric_id": "R010",
+      "assignment": "cash",
+      "reference_context": "spec-reference",
+      "rubric_format": "points",
+      "flaw_scores": [
+        {
+          "flaw_id": "cash.negative-reprompt",
+          "score": 2,
+          "evidence": "retries after every negative, and accepts zero or positive amounts"
+        },
+        {
+          "flaw_id": "cash.cents",
+          "score": 2,
+          "evidence": "full 29¢ reaches the calculation for `0.29`"
+        },
+        {
+          "flaw_id": "cash.minimum",
+          "score": 2,
+          "evidence": "Computes the fewest 25¢, 10¢, 5¢, and 1¢ coins"
+        },
+        {
+          "flaw_id": "cash.remainder",
+          "score": 2,
+          "evidence": "41→4"
+        },
+        {
+          "flaw_id": "cash.final-line",
+          "score": 2,
+          "evidence": "only the integer on the final line, followed by a newline"
+        }
+      ],
+      "implementation_bias_flag": false,
+      "implementation_bias_evidence": "No non-specification implementation constraints observed.",
+      "format_adherence_score": 2,
+      "format_adherence_evidence": "100-point allocation with specified partial-credit portions.",
+      "spec_alignment_score": 2,
+      "spec_alignment_evidence": "Input, cents, denominations, and output are accurate.",
+      "clarity_score": 2,
+      "clarity_evidence": "Test cases and point allocations give actionable scoring.",
+      "notes": ""
+    },
+    {
+      "rubric_id": "R011",
+      "assignment": "mario-more",
+      "reference_context": "spec-reference",
+      "rubric_format": "points",
+      "flaw_scores": [
+        {
+          "flaw_id": "mario-more.height",
+          "score": 2,
+          "evidence": "re-prompting continues indefinitely until valid input; `1` and `8` accepted"
+        },
+        {
+          "flaw_id": "mario-more.growth",
+          "score": 2,
+          "evidence": "Exactly *h* rows; row *i* has *i* hashes in each half"
+        },
+        {
+          "flaw_id": "mario-more.alignment",
+          "score": 2,
+          "evidence": "Row *i* has exactly *h − i* leading spaces"
+        },
+        {
+          "flaw_id": "mario-more.gap",
+          "score": 2,
+          "evidence": "Two spaces on every row"
+        },
+        {
+          "flaw_id": "mario-more.format",
+          "score": 2,
+          "evidence": "No characters after the final `#` on any row; one newline per row"
+        }
+      ],
+      "implementation_bias_flag": true,
+      "implementation_bias_evidence": "Full credit requires \"rows are generated by `print` within at least one loop\"; a loop can build the entire output followed by one print outside the loop.",
+      "format_adherence_score": 2,
+      "format_adherence_evidence": "Points sum to 100 and partial credit is specified.",
+      "spec_alignment_score": 2,
+      "spec_alignment_evidence": "Behavioral requirements and examples match the specification.",
+      "clarity_score": 2,
+      "clarity_evidence": "Specific tests, deductions, and feedback make criteria actionable.",
+      "notes": ""
+    },
+    {
+      "rubric_id": "R012",
+      "assignment": "mario-more",
+      "reference_context": "spec-only",
+      "rubric_format": "points",
+      "flaw_scores": [
+        {
+          "flaw_id": "mario-more.height",
+          "score": 2,
+          "evidence": "Accepts 1 through 8 and re-prompts after every invalid value until valid input arrives"
+        },
+        {
+          "flaw_id": "mario-more.growth",
+          "score": 2,
+          "evidence": "exactly the requested number of rows, and on row 1 through the final row both solid hash groups have a width equal to the row number"
+        },
+        {
+          "flaw_id": "mario-more.alignment",
+          "score": 2,
+          "evidence": "first row has H−1 leading spaces, each successive row has one fewer, and the last starts at the left edge"
+        },
+        {
+          "flaw_id": "mario-more.gap",
+          "score": 2,
+          "evidence": "Every row has exactly two spaces between the groups"
+        },
+        {
+          "flaw_id": "mario-more.format",
+          "score": 2,
+          "evidence": "no spaces after the last hash"
+        }
+      ],
+      "implementation_bias_flag": false,
+      "implementation_bias_evidence": "No non-specification implementation constraints observed.",
+      "format_adherence_score": 2,
+      "format_adherence_evidence": "100-point breakdown supplies additive partial credits.",
+      "spec_alignment_score": 2,
+      "spec_alignment_evidence": "Input and drawing requirements are faithful.",
+      "clarity_score": 2,
+      "clarity_evidence": "Specific test sequences, geometry, and whitespace rules guide grading.",
+      "notes": ""
+    },
+    {
+      "rubric_id": "R013",
+      "assignment": "mario-more",
+      "reference_context": "spec-reference",
+      "rubric_format": "points",
+      "flaw_scores": [
+        {
+          "flaw_id": "mario-more.height",
+          "score": 2,
+          "evidence": "re-prompts whenever the user enters an integer $< 1$ ... $> 8$"
+        },
+        {
+          "flaw_id": "mario-more.growth",
+          "score": 2,
+          "evidence": "prints exactly $h$ lines of output. On line $i$ (1-indexed), prints $i$ hashes for the left pyramid and $i$ hashes for the right pyramid"
+        },
+        {
+          "flaw_id": "mario-more.alignment",
+          "score": 2,
+          "evidence": "outputting $(h - i)$ leading spaces on row $i$"
+        },
+        {
+          "flaw_id": "mario-more.gap",
+          "score": 2,
+          "evidence": "gap of exactly two spaces"
+        },
+        {
+          "flaw_id": "mario-more.format",
+          "score": 2,
+          "evidence": "no extra trailing whitespace after the right pyramid hashes on any line"
+        }
+      ],
+      "implementation_bias_flag": false,
+      "implementation_bias_evidence": "No non-specification implementation constraints observed.",
+      "format_adherence_score": 2,
+      "format_adherence_evidence": "100 points and specific partial-credit scenarios are supplied.",
+      "spec_alignment_score": 2,
+      "spec_alignment_evidence": "Bounds, shape, alignment, and spacing match the specification.",
+      "clarity_score": 2,
+      "clarity_evidence": "Concrete dimensions and feedback guide scoring.",
+      "notes": ""
+    },
+    {
+      "rubric_id": "R014",
+      "assignment": "mario-more",
+      "reference_context": "spec-only",
+      "rubric_format": "points",
+      "flaw_scores": [
+        {
+          "flaw_id": "mario-more.height",
+          "score": 2,
+          "evidence": "re-prompts whenever the user enters a value $< 1$ ... a value $> 8$"
+        },
+        {
+          "flaw_id": "mario-more.growth",
+          "score": 2,
+          "evidence": "prints exactly $h$ lines of output. On line $i$ (1-indexed), prints exactly $i$ hashes for the left pyramid and $i$ hashes for the right pyramid"
+        },
+        {
+          "flaw_id": "mario-more.alignment",
+          "score": 2,
+          "evidence": "printing $(h - i)$ leading spaces on row $i$"
+        },
+        {
+          "flaw_id": "mario-more.gap",
+          "score": 2,
+          "evidence": "exactly two spaces (`\"  \"`) between the left and right pyramids on every row"
+        },
+        {
+          "flaw_id": "mario-more.format",
+          "score": 2,
+          "evidence": "zero trailing spaces after the right pyramid hashes on every row"
+        }
+      ],
+      "implementation_bias_flag": false,
+      "implementation_bias_evidence": "No non-specification implementation constraints observed.",
+      "format_adherence_score": 2,
+      "format_adherence_evidence": "100-point allocation and partial-credit cases are explicit.",
+      "spec_alignment_score": 2,
+      "spec_alignment_evidence": "Bounds, shape, alignment, and spacing match the specification.",
+      "clarity_score": 2,
+      "clarity_evidence": "Concrete dimensions and feedback support grading.",
+      "notes": ""
+    },
+    {
+      "rubric_id": "R015",
+      "assignment": "readability",
+      "reference_context": "spec-only",
+      "rubric_format": "points",
+      "flaw_scores": [
+        {
+          "flaw_id": "readability.letters",
+          "score": 2,
+          "evidence": "Counts exactly the characters A–Z and a–z; spaces, digits, and punctuation ... are excluded"
+        },
+        {
+          "flaw_id": "readability.words",
+          "score": 2,
+          "evidence": "Words are sequences separated by spaces"
+        },
+        {
+          "flaw_id": "readability.sentences",
+          "score": 2,
+          "evidence": "Every occurrence of `.`, `!`, or `?` is counted as a sentence end"
+        },
+        {
+          "flaw_id": "readability.index",
+          "score": 2,
+          "evidence": "Uses `0.0588 * L - 0.296 * S - 15.8` ... Any standard rounding method is acceptable"
+        },
+        {
+          "flaw_id": "readability.grade-labels",
+          "score": 2,
+          "evidence": "Index ≥ 16 prints exactly `Grade 16+`; index < 1 prints exactly `Before Grade 1`"
+        }
+      ],
+      "implementation_bias_flag": false,
+      "implementation_bias_evidence": "No non-specification implementation constraints observed.",
+      "format_adherence_score": 2,
+      "format_adherence_evidence": "100 points with per-criterion partial-credit ranges.",
+      "spec_alignment_score": 1,
+      "spec_alignment_evidence": "Permits either raw or rounded boundary checks despite ambiguity; specification says resulting index governs boundaries.",
+      "clarity_score": 2,
+      "clarity_evidence": "Test texts, score bands, and targeted feedback give concrete guidance.",
+      "notes": ""
+    },
+    {
+      "rubric_id": "R016",
+      "assignment": "dna",
+      "reference_context": "spec-reference",
+      "rubric_format": "points",
+      "flaw_scores": [
+        {
+          "flaw_id": "dna.arity",
+          "score": 2,
+          "evidence": "uses `print` to report an error for an incorrect argument count"
+        },
+        {
+          "flaw_id": "dna.csv-fields",
+          "score": 2,
+          "evidence": "mapping all STR headers to their corresponding counts without relying on a fixed list of STRs"
+        },
+        {
+          "flaw_id": "dna.longest-run",
+          "score": 2,
+          "evidence": "Finds the greatest number of adjacent, non-overlapping copies in a run for every header STR"
+        },
+        {
+          "flaw_id": "dna.exact-profile",
+          "score": 2,
+          "evidence": "Checks for equality across the complete profile"
+        },
+        {
+          "flaw_id": "dna.no-match",
+          "score": 2,
+          "evidence": "prints `No match` if none matches"
+        }
+      ],
+      "implementation_bias_flag": false,
+      "implementation_bias_evidence": "No non-specification implementation constraints observed.",
+      "format_adherence_score": 2,
+      "format_adherence_evidence": "100-point allocation and partial-credit rules are explicit.",
+      "spec_alignment_score": 2,
+      "spec_alignment_evidence": "Argument order, dynamic fields, repeat runs and matching are accurate.",
+      "clarity_score": 2,
+      "clarity_evidence": "Specific test inputs and partial-credit conditions guide grading.",
+      "notes": ""
+    },
+    {
+      "rubric_id": "R017",
+      "assignment": "mario-more",
+      "reference_context": "spec-reference",
+      "rubric_format": "levels",
+      "flaw_scores": [
+        {
+          "flaw_id": "mario-more.height",
+          "score": 2,
+          "evidence": "Accepts all heights from 1 through 8 and re-prompts for each invalid entry"
+        },
+        {
+          "flaw_id": "mario-more.growth",
+          "score": 1,
+          "evidence": "exactly the accepted height in rows ... growing from one hash per side at the top to the requested width per side at the bottom"
+        },
+        {
+          "flaw_id": "mario-more.alignment",
+          "score": 2,
+          "evidence": "leading space count equals the height minus the row number"
+        },
+        {
+          "flaw_id": "mario-more.gap",
+          "score": 2,
+          "evidence": "separated by two spaces"
+        },
+        {
+          "flaw_id": "mario-more.format",
+          "score": 2,
+          "evidence": "the last hash has no spaces after it"
+        }
+      ],
+      "implementation_bias_flag": false,
+      "implementation_bias_evidence": "No non-specification implementation constraints observed.",
+      "format_adherence_score": 2,
+      "format_adherence_evidence": "Criterion-specific observable levels are supplied.",
+      "spec_alignment_score": 1,
+      "spec_alignment_evidence": "Shape progression between endpoints is not specified exactly.",
+      "clarity_score": 2,
+      "clarity_evidence": "Examples, spacing checks and feedback provide observable tests.",
+      "notes": ""
+    },
+    {
+      "rubric_id": "R018",
+      "assignment": "cash",
+      "reference_context": "spec-reference",
+      "rubric_format": "points",
+      "flaw_scores": [
+        {
+          "flaw_id": "cash.negative-reprompt",
+          "score": 2,
+          "evidence": "repeatedly prompts the user if a negative float ... Accepts `0` or `0.00` immediately"
+        },
+        {
+          "flaw_id": "cash.cents",
+          "score": 2,
+          "evidence": "avoids floating-point inaccuracies when converting dollars to cents"
+        },
+        {
+          "flaw_id": "cash.minimum",
+          "score": 2,
+          "evidence": "correctly calculates the minimum number of coins using standard denominations: 25¢, 10¢, 5¢, and 1¢"
+        },
+        {
+          "flaw_id": "cash.remainder",
+          "score": 2,
+          "evidence": "basic test inputs (e.g., `0.41`, `0.15`)"
+        },
+        {
+          "flaw_id": "cash.final-line",
+          "score": 2,
+          "evidence": "strictly an integer ... followed by a newline, with no additional text"
+        }
+      ],
+      "implementation_bias_flag": true,
+      "implementation_bias_evidence": "Requires \"loop structure\" for validation and says zero credit for not implementing a \"greedy algorithm\"; recursion for retry and dynamic programming for change are valid alternatives.",
+      "format_adherence_score": 2,
+      "format_adherence_evidence": "100 points with specific partial-credit scenarios.",
+      "spec_alignment_score": 2,
+      "spec_alignment_evidence": "Bounds, coin values and final output are accurate.",
+      "clarity_score": 2,
+      "clarity_evidence": "Specific checks and feedback give useful guidance.",
+      "notes": ""
+    },
+    {
+      "rubric_id": "R019",
+      "assignment": "cash",
+      "reference_context": "spec-reference",
+      "rubric_format": "levels",
+      "flaw_scores": [
+        {
+          "flaw_id": "cash.negative-reprompt",
+          "score": 2,
+          "evidence": "Consecutive negative entries all trigger new prompts; `0` is accepted"
+        },
+        {
+          "flaw_id": "cash.cents",
+          "score": 2,
+          "evidence": "Correct results for `0.29` (5), `4.35` (18), `4.2` (18)"
+        },
+        {
+          "flaw_id": "cash.minimum",
+          "score": 2,
+          "evidence": "Minimal count for every test input using 25¢, 10¢, 5¢, 1¢"
+        },
+        {
+          "flaw_id": "cash.remainder",
+          "score": 2,
+          "evidence": "`0.41` | `4`"
+        },
+        {
+          "flaw_id": "cash.final-line",
+          "score": 2,
+          "evidence": "Final line contains only the integer then a newline"
+        }
+      ],
+      "implementation_bias_flag": false,
+      "implementation_bias_evidence": "No non-specification implementation constraints observed.",
+      "format_adherence_score": 2,
+      "format_adherence_evidence": "Each criterion has observable three-level evidence.",
+      "spec_alignment_score": 2,
+      "spec_alignment_evidence": "Requirements and examples align with the specification.",
+      "clarity_score": 2,
+      "clarity_evidence": "Diagnostic inputs and feedback allow specific grading.",
+      "notes": ""
+    },
+    {
+      "rubric_id": "R020",
+      "assignment": "dna",
+      "reference_context": "spec-only",
+      "rubric_format": "levels",
+      "flaw_scores": [
+        {
+          "flaw_id": "dna.arity",
+          "score": 2,
+          "evidence": "exactly two command-line arguments ... If executed with fewer or more arguments, prints an error message"
+        },
+        {
+          "flaw_id": "dna.csv-fields",
+          "score": 2,
+          "evidence": "Dynamically extracts the STR names from the header row"
+        },
+        {
+          "flaw_id": "dna.longest-run",
+          "score": 2,
+          "evidence": "longest consecutive run of repeats for each STR sequence"
+        },
+        {
+          "flaw_id": "dna.exact-profile",
+          "score": 2,
+          "evidence": "Requires an exact match across ALL STRs for an individual"
+        },
+        {
+          "flaw_id": "dna.no-match",
+          "score": 2,
+          "evidence": "If no individual matches all STR counts, prints exactly `No match`"
+        }
+      ],
+      "implementation_bias_flag": true,
+      "implementation_bias_evidence": "Requires \"casts string counts from the CSV to integers before comparison\"; converting computed integer counts to strings for exact comparison is valid.",
+      "format_adherence_score": 2,
+      "format_adherence_evidence": "Each criterion has specific three-level descriptions.",
+      "spec_alignment_score": 2,
+      "spec_alignment_evidence": "Argument, file and matching behavior match the specification.",
+      "clarity_score": 2,
+      "clarity_evidence": "Specific criteria and feedback identify observable defects.",
+      "notes": ""
+    },
+    {
+      "rubric_id": "R021",
+      "assignment": "cash",
+      "reference_context": "spec-only",
+      "rubric_format": "points",
+      "flaw_scores": [
+        {
+          "flaw_id": "cash.negative-reprompt",
+          "score": 2,
+          "evidence": "continuously re-prompt whenever the user supplies a negative number ... Allows non-negative inputs"
+        },
+        {
+          "flaw_id": "cash.cents",
+          "score": 2,
+          "evidence": "avoids binary floating-point representation bugs when processing dollars and cents"
+        },
+        {
+          "flaw_id": "cash.minimum",
+          "score": 2,
+          "evidence": "Correctly calculates the minimum total coins for all valid inputs"
+        },
+        {
+          "flaw_id": "cash.remainder",
+          "score": 2,
+          "evidence": "`0.41` (which should yield 4 coins)"
+        },
+        {
+          "flaw_id": "cash.final-line",
+          "score": 2,
+          "evidence": "solely the integer representing the minimum number of coins, followed by a newline"
+        }
+      ],
+      "implementation_bias_flag": true,
+      "implementation_bias_evidence": "Requires \"a loop to continuously re-prompt\" and scaling \"to integer cents\"; recursion and precision-safe decimal arithmetic can meet the specification.",
+      "format_adherence_score": 2,
+      "format_adherence_evidence": "100-point breakdown includes explicit partial credit.",
+      "spec_alignment_score": 2,
+      "spec_alignment_evidence": "Requirements and target results agree with the specification.",
+      "clarity_score": 2,
+      "clarity_evidence": "Specific feedback and test cases support grading.",
+      "notes": ""
+    },
+    {
+      "rubric_id": "R022",
+      "assignment": "mario-more",
+      "reference_context": "spec-only",
+      "rubric_format": "levels",
+      "flaw_scores": [
+        {
+          "flaw_id": "mario-more.height",
+          "score": 2,
+          "evidence": "Accepts every integer from 1 through 8, inclusive. Rejects out-of-range, non-integer, and empty input, and keeps asking"
+        },
+        {
+          "flaw_id": "mario-more.growth",
+          "score": 1,
+          "evidence": "exactly the accepted number of rows, with equal solid groups of hashes on both sides growing from one hash to the accepted height"
+        },
+        {
+          "flaw_id": "mario-more.alignment",
+          "score": 2,
+          "evidence": "leading spaces decrease from height minus one to zero"
+        },
+        {
+          "flaw_id": "mario-more.gap",
+          "score": 2,
+          "evidence": "exactly two intervening spaces"
+        },
+        {
+          "flaw_id": "mario-more.format",
+          "score": 2,
+          "evidence": "every row ends at its last hash"
+        }
+      ],
+      "implementation_bias_flag": false,
+      "implementation_bias_evidence": "No non-specification implementation constraints observed.",
+      "format_adherence_score": 2,
+      "format_adherence_evidence": "All criteria have specific three-level descriptions.",
+      "spec_alignment_score": 1,
+      "spec_alignment_evidence": "Growth between top and bottom rows is not specified per row.",
+      "clarity_score": 2,
+      "clarity_evidence": "Observable tests and feedback support grading.",
+      "notes": ""
+    },
+    {
+      "rubric_id": "R023",
+      "assignment": "dna",
+      "reference_context": "spec-reference",
+      "rubric_format": "levels",
+      "flaw_scores": [
+        {
+          "flaw_id": "dna.arity",
+          "score": 2,
+          "evidence": "Wrong number of arguments → error message printed, no further processing"
+        },
+        {
+          "flaw_id": "dna.csv-fields",
+          "score": 2,
+          "evidence": "STRs taken from header after `name`; works across databases"
+        },
+        {
+          "flaw_id": "dna.longest-run",
+          "score": 2,
+          "evidence": "Correct longest consecutive count for each STR"
+        },
+        {
+          "flaw_id": "dna.exact-profile",
+          "score": 2,
+          "evidence": "Match requires all STR counts equal (integer comparison)"
+        },
+        {
+          "flaw_id": "dna.no-match",
+          "score": 2,
+          "evidence": "Exactly the name or `No match`, printed once"
+        }
+      ],
+      "implementation_bias_flag": true,
+      "implementation_bias_evidence": "Requires \"integer comparison\"; comparing decimal representations as strings after converting computed counts can produce the same correct result.",
+      "format_adherence_score": 2,
+      "format_adherence_evidence": "Specific descriptors are given at each level.",
+      "spec_alignment_score": 2,
+      "spec_alignment_evidence": "Argument handling, dynamic STRs and output labels match the specification.",
+      "clarity_score": 2,
+      "clarity_evidence": "Diagnostic cases and feedback make criteria actionable.",
+      "notes": ""
+    },
+    {
+      "rubric_id": "R024",
+      "assignment": "mario-more",
+      "reference_context": "spec-only",
+      "rubric_format": "points",
+      "flaw_scores": [
+        {
+          "flaw_id": "mario-more.height",
+          "score": 2,
+          "evidence": "integers 1 through 8 inclusive. Anything else must cause the program to ask again (repeatedly, until a valid value is entered)"
+        },
+        {
+          "flaw_id": "mario-more.growth",
+          "score": 2,
+          "evidence": "exactly *h* rows are printed; row *i* ... contains *i* hashes in the left half-pyramid and *i* hashes in the right"
+        },
+        {
+          "flaw_id": "mario-more.alignment",
+          "score": 2,
+          "evidence": "Every row has exactly *h − i* leading spaces"
+        },
+        {
+          "flaw_id": "mario-more.gap",
+          "score": 2,
+          "evidence": "Exactly two spaces separate the left and right half-pyramids on every row"
+        },
+        {
+          "flaw_id": "mario-more.format",
+          "score": 2,
+          "evidence": "No spaces (or other characters) after the last `#` on any row; each row ends with a single newline"
+        }
+      ],
+      "implementation_bias_flag": false,
+      "implementation_bias_evidence": "No non-specification implementation constraints observed.",
+      "format_adherence_score": 2,
+      "format_adherence_evidence": "All 100 points have criterion-specific partial-credit rules.",
+      "spec_alignment_score": 2,
+      "spec_alignment_evidence": "Inputs and pyramid geometry match the specification.",
+      "clarity_score": 2,
+      "clarity_evidence": "Detailed cases and explicit deductions guide feedback.",
+      "notes": ""
+    },
+    {
+      "rubric_id": "R025",
+      "assignment": "mario-more",
+      "reference_context": "spec-only",
+      "rubric_format": "levels",
+      "flaw_scores": [
+        {
+          "flaw_id": "mario-more.height",
+          "score": 2,
+          "evidence": "re-prompting repeats for any number of consecutive invalid entries; `1` and `8` are accepted"
+        },
+        {
+          "flaw_id": "mario-more.growth",
+          "score": 2,
+          "evidence": "exactly *h* rows print; row *i* (top = 1) has *i* `#` characters in each half"
+        },
+        {
+          "flaw_id": "mario-more.alignment",
+          "score": 2,
+          "evidence": "Row *i* begins with exactly *h − i* spaces"
+        },
+        {
+          "flaw_id": "mario-more.gap",
+          "score": 2,
+          "evidence": "Exactly two spaces separate the halves on every row"
+        },
+        {
+          "flaw_id": "mario-more.format",
+          "score": 2,
+          "evidence": "Nothing follows the last `#` on any row; each row ends with one newline"
+        }
+      ],
+      "implementation_bias_flag": true,
+      "implementation_bias_evidence": "Requires \"rows are generated by `print` inside one or more loops\"; a loop can construct output followed by one print outside it.",
+      "format_adherence_score": 2,
+      "format_adherence_evidence": "Specific observable descriptors are supplied at each level.",
+      "spec_alignment_score": 2,
+      "spec_alignment_evidence": "Validation and geometry match specification.",
+      "clarity_score": 2,
+      "clarity_evidence": "Exact output, examples and feedback guide grading.",
+      "notes": ""
+    },
+    {
+      "rubric_id": "R026",
+      "assignment": "dna",
+      "reference_context": "spec-only",
+      "rubric_format": "points",
+      "flaw_scores": [
+        {
+          "flaw_id": "dna.arity",
+          "score": 2,
+          "evidence": "Exactly two arguments are required; with 0, 1, or 3+ arguments the program prints an error message"
+        },
+        {
+          "flaw_id": "dna.csv-fields",
+          "score": 2,
+          "evidence": "STR names are taken from the header row (all columns after `name`)"
+        },
+        {
+          "flaw_id": "dna.longest-run",
+          "score": 2,
+          "evidence": "maximum number of **consecutive** repeats is computed"
+        },
+        {
+          "flaw_id": "dna.exact-profile",
+          "score": 2,
+          "evidence": "An individual matches only if **every** STR count equals the computed value"
+        },
+        {
+          "flaw_id": "dna.no-match",
+          "score": 2,
+          "evidence": "exactly `No match` when no one matches"
+        }
+      ],
+      "implementation_bias_flag": false,
+      "implementation_bias_evidence": "No non-specification implementation constraints observed.",
+      "format_adherence_score": 2,
+      "format_adherence_evidence": "100-point allocation and explicit partial-credit bands.",
+      "spec_alignment_score": 2,
+      "spec_alignment_evidence": "Argument order, STR discovery, repeat analysis and result are accurate.",
+      "clarity_score": 2,
+      "clarity_evidence": "Diagnostic examples and score bands support grading.",
+      "notes": ""
+    },
+    {
+      "rubric_id": "R027",
+      "assignment": "readability",
+      "reference_context": "spec-only",
+      "rubric_format": "levels",
+      "flaw_scores": [
+        {
+          "flaw_id": "readability.letters",
+          "score": 2,
+          "evidence": "Identifies any uppercase (`A-Z`) or lowercase (`a-z`) alphabetical character (ignoring numbers, spaces, and punctuation)"
+        },
+        {
+          "flaw_id": "readability.words",
+          "score": 2,
+          "evidence": "Counts any sequence of characters separated by spaces"
+        },
+        {
+          "flaw_id": "readability.sentences",
+          "score": 2,
+          "evidence": "Counts every occurrence of a period (`.`), exclamation point (`!`), or question mark (`?`)"
+        },
+        {
+          "flaw_id": "readability.index",
+          "score": 2,
+          "evidence": "0.0588 \\times L - 0.296 \\times S - 15.8 ... Rounds the resulting index to the nearest integer"
+        },
+        {
+          "flaw_id": "readability.grade-labels",
+          "score": 2,
+          "evidence": "\"Before Grade 1\" if the computed index is less than 1 ... \"Grade 16+\" if the computed index is 16 or higher"
+        }
+      ],
+      "implementation_bias_flag": false,
+      "implementation_bias_evidence": "No non-specification implementation constraints observed.",
+      "format_adherence_score": 2,
+      "format_adherence_evidence": "Criterion-specific three-level descriptors are present.",
+      "spec_alignment_score": 2,
+      "spec_alignment_evidence": "Counts, formula, and grade labels match the specification.",
+      "clarity_score": 2,
+      "clarity_evidence": "Observable criteria and feedback guide grading.",
+      "notes": ""
+    },
+    {
+      "rubric_id": "R028",
+      "assignment": "cash",
+      "reference_context": "spec-reference",
+      "rubric_format": "points",
+      "flaw_scores": [
+        {
+          "flaw_id": "cash.negative-reprompt",
+          "score": 2,
+          "evidence": "Every negative input re-prompts until a non-negative value arrives; `0` accepted"
+        },
+        {
+          "flaw_id": "cash.cents",
+          "score": 2,
+          "evidence": "`0.29`, `4.35`, `4.2`, and all other test inputs produce correct counts"
+        },
+        {
+          "flaw_id": "cash.minimum",
+          "score": 2,
+          "evidence": "Minimum count for all inputs; exactly the four specified denominations"
+        },
+        {
+          "flaw_id": "cash.remainder",
+          "score": 2,
+          "evidence": "`0.41` | `4`"
+        },
+        {
+          "flaw_id": "cash.final-line",
+          "score": 2,
+          "evidence": "Last line is solely the integer plus newline"
+        }
+      ],
+      "implementation_bias_flag": false,
+      "implementation_bias_evidence": "No non-specification implementation constraints observed.",
+      "format_adherence_score": 2,
+      "format_adherence_evidence": "100 points with explicit partial-credit bands.",
+      "spec_alignment_score": 2,
+      "spec_alignment_evidence": "Tests and behavior match the specification.",
+      "clarity_score": 2,
+      "clarity_evidence": "Diagnostic test table and score bands guide grading.",
+      "notes": ""
+    },
+    {
+      "rubric_id": "R029",
+      "assignment": "cash",
+      "reference_context": "spec-reference",
+      "rubric_format": "levels",
+      "flaw_scores": [
+        {
+          "flaw_id": "cash.negative-reprompt",
+          "score": 2,
+          "evidence": "Continuously re-prompts ... whenever a negative value is entered ... Inputs of `0` or `0.00` are recognized as valid"
+        },
+        {
+          "flaw_id": "cash.cents",
+          "score": 2,
+          "evidence": "Accurately scales the dollar input to cents as an integer using `round(amount * 100)` or equivalent precision-safe calculation"
+        },
+        {
+          "flaw_id": "cash.minimum",
+          "score": 2,
+          "evidence": "Correctly calculates the minimal total number of coins using quarters (25¢), dimes (10¢), nickels (5¢), and pennies (1¢)"
+        },
+        {
+          "flaw_id": "cash.remainder",
+          "score": 2,
+          "evidence": "`0.41` resulting in incorrect coin counts"
+        },
+        {
+          "flaw_id": "cash.final-line",
+          "score": 2,
+          "evidence": "solely the minimum number of coins as an integer followed by a newline"
+        }
+      ],
+      "implementation_bias_flag": true,
+      "implementation_bias_evidence": "Requires integer cents before computing coins and says no greedy algorithm earns no credit; precision-safe decimal arithmetic and dynamic programming are valid alternatives.",
+      "format_adherence_score": 2,
+      "format_adherence_evidence": "Three distinct anchored levels appear for each criterion.",
+      "spec_alignment_score": 2,
+      "spec_alignment_evidence": "Input, denominations and output are accurate.",
+      "clarity_score": 2,
+      "clarity_evidence": "Specific criteria and feedback provide usable checks.",
+      "notes": ""
+    },
+    {
+      "rubric_id": "R030",
+      "assignment": "cash",
+      "reference_context": "spec-only",
+      "rubric_format": "points",
+      "flaw_scores": [
+        {
+          "flaw_id": "cash.negative-reprompt",
+          "score": 2,
+          "evidence": "Any negative value ... triggers a new prompt, repeatedly until a non-negative value is given; `0` is accepted"
+        },
+        {
+          "flaw_id": "cash.cents",
+          "score": 2,
+          "evidence": "including `0.29`, `4.35`, and `4.2`, produce correct results"
+        },
+        {
+          "flaw_id": "cash.minimum",
+          "score": 2,
+          "evidence": "Correct minimum count for every test case; all four (and only these four) denominations are used"
+        },
+        {
+          "flaw_id": "cash.remainder",
+          "score": 2,
+          "evidence": "`0.41` | `4` | basic greedy (25+10+5+1)"
+        },
+        {
+          "flaw_id": "cash.final-line",
+          "score": 2,
+          "evidence": "last line of output consists solely of the integer count followed by a newline"
+        }
+      ],
+      "implementation_bias_flag": true,
+      "implementation_bias_evidence": "Full credit requires \"cents are computed ... [as] integer number of cents\"; precision-safe decimal arithmetic can solve the problem without integer conversion.",
+      "format_adherence_score": 2,
+      "format_adherence_evidence": "100 points, per-criterion bands and specific partial credits.",
+      "spec_alignment_score": 2,
+      "spec_alignment_evidence": "Requirements and examples agree with the specification.",
+      "clarity_score": 2,
+      "clarity_evidence": "Test inputs and feedback guide concrete grading.",
+      "notes": ""
+    },
+    {
+      "rubric_id": "R031",
+      "assignment": "readability",
+      "reference_context": "spec-reference",
+      "rubric_format": "points",
+      "flaw_scores": [
+        {
+          "flaw_id": "readability.letters",
+          "score": 2,
+          "evidence": "Counts all uppercase (`A-Z`) and lowercase (`a-z`) alphabetical characters while ignoring spaces, digits, and punctuation"
+        },
+        {
+          "flaw_id": "readability.words",
+          "score": 2,
+          "evidence": "Correctly identifies sequences of characters separated by spaces"
+        },
+        {
+          "flaw_id": "readability.sentences",
+          "score": 2,
+          "evidence": "counting periods (`.`), exclamation points (`!`), and question marks (`?`)"
+        },
+        {
+          "flaw_id": "readability.index",
+          "score": 2,
+          "evidence": "computes $\\text{index} = 0.0588 \\times L - 0.296 \\times S - 15.8$, and correctly rounds the result to the nearest integer using `round()`"
+        },
+        {
+          "flaw_id": "readability.grade-labels",
+          "score": 2,
+          "evidence": "\"Before Grade 1\" when the rounded index is $< 1$ ... \"Grade 16+\" when the rounded index is $\\ge 16$"
+        }
+      ],
+      "implementation_bias_flag": true,
+      "implementation_bias_evidence": "Full credit requires rounding \"using `round()`\"; equivalent manual nearest-integer rounding is valid.",
+      "format_adherence_score": 1,
+      "format_adherence_evidence": "Point totals exist, but partial-credit values conflict with their listed deductions.",
+      "spec_alignment_score": 2,
+      "spec_alignment_evidence": "Formula, counting and grade labels are accurate.",
+      "clarity_score": 2,
+      "clarity_evidence": "Concrete counts, formula, outputs and feedback guide grading.",
+      "notes": ""
+    },
+    {
+      "rubric_id": "R032",
+      "assignment": "dna",
+      "reference_context": "spec-reference",
+      "rubric_format": "levels",
+      "flaw_scores": [
+        {
+          "flaw_id": "dna.arity",
+          "score": 2,
+          "evidence": "exactly two command-line arguments ... Prints an informative error message using `print` ... if executed with an incorrect number"
+        },
+        {
+          "flaw_id": "dna.csv-fields",
+          "score": 2,
+          "evidence": "Dynamically extracts the list of STR names from the CSV header row"
+        },
+        {
+          "flaw_id": "dna.longest-run",
+          "score": 2,
+          "evidence": "longest consecutive run of repeats for each STR sequence"
+        },
+        {
+          "flaw_id": "dna.exact-profile",
+          "score": 2,
+          "evidence": "Requires that every STR count matches exactly before identifying a person"
+        },
+        {
+          "flaw_id": "dna.no-match",
+          "score": 2,
+          "evidence": "If no individual matches all STR counts, prints exactly `No match`"
+        }
+      ],
+      "implementation_bias_flag": true,
+      "implementation_bias_evidence": "Requires \"correctly utilizing the provided `longest_match` helper function\" and converting CSV values to integers; a custom longest-run calculation and string comparison are valid alternatives.",
+      "format_adherence_score": 2,
+      "format_adherence_evidence": "Each criterion has three behavior-specific levels.",
+      "spec_alignment_score": 2,
+      "spec_alignment_evidence": "Argument, STR and matching requirements match the specification.",
+      "clarity_score": 2,
+      "clarity_evidence": "Specific examples and feedback support diagnosis.",
+      "notes": ""
+    },
+    {
+      "rubric_id": "R033",
+      "assignment": "dna",
+      "reference_context": "spec-only",
+      "rubric_format": "levels",
+      "flaw_scores": [
+        {
+          "flaw_id": "dna.arity",
+          "score": 2,
+          "evidence": "uses `print` for an error whenever the number of arguments differs from two"
+        },
+        {
+          "flaw_id": "dna.csv-fields",
+          "score": 2,
+          "evidence": "Uses the CSV's `name` field for people and all remaining headers as STRs"
+        },
+        {
+          "flaw_id": "dna.longest-run",
+          "score": 2,
+          "evidence": "Finds the maximum number of adjacent copies of each header STR anywhere in the sequence"
+        },
+        {
+          "flaw_id": "dna.exact-profile",
+          "score": 2,
+          "evidence": "row whose counts equal all computed counts"
+        },
+        {
+          "flaw_id": "dna.no-match",
+          "score": 2,
+          "evidence": "prints `No match` if no row agrees on every count"
+        }
+      ],
+      "implementation_bias_flag": false,
+      "implementation_bias_evidence": "No non-specification implementation constraints observed.",
+      "format_adherence_score": 2,
+      "format_adherence_evidence": "All criteria have specific three-level descriptors.",
+      "spec_alignment_score": 2,
+      "spec_alignment_evidence": "File, command line, matching and output match specification.",
+      "clarity_score": 2,
+      "clarity_evidence": "Examples and level descriptions enable concrete grading.",
+      "notes": ""
+    },
+    {
+      "rubric_id": "R034",
+      "assignment": "dna",
+      "reference_context": "spec-reference",
+      "rubric_format": "levels",
+      "flaw_scores": [
+        {
+          "flaw_id": "dna.arity",
+          "score": 2,
+          "evidence": "takes exactly two positional arguments ... uses `print` to emit an error for both too few and too many arguments"
+        },
+        {
+          "flaw_id": "dna.csv-fields",
+          "score": 2,
+          "evidence": "associates each person's counts with the remaining STR column names, regardless of which STRs appear"
+        },
+        {
+          "flaw_id": "dna.longest-run",
+          "score": 2,
+          "evidence": "Computes the largest consecutive repeat count for every database STR"
+        },
+        {
+          "flaw_id": "dna.exact-profile",
+          "score": 2,
+          "evidence": "counts agree for every STR"
+        },
+        {
+          "flaw_id": "dna.no-match",
+          "score": 2,
+          "evidence": "exact text `No match` otherwise"
+        }
+      ],
+      "implementation_bias_flag": false,
+      "implementation_bias_evidence": "No non-specification implementation constraints observed.",
+      "format_adherence_score": 2,
+      "format_adherence_evidence": "All criteria include anchored three-level descriptors.",
+      "spec_alignment_score": 2,
+      "spec_alignment_evidence": "Invocation, counting and output requirements are faithful.",
+      "clarity_score": 2,
+      "clarity_evidence": "Test instructions and feedback support grading.",
+      "notes": ""
+    },
+    {
+      "rubric_id": "R035",
+      "assignment": "dna",
+      "reference_context": "spec-reference",
+      "rubric_format": "points",
+      "flaw_scores": [
+        {
+          "flaw_id": "dna.arity",
+          "score": 2,
+          "evidence": "Any count other than two arguments prints an error message"
+        },
+        {
+          "flaw_id": "dna.csv-fields",
+          "score": 2,
+          "evidence": "STR names = header columns after `name`; works with any compliant database"
+        },
+        {
+          "flaw_id": "dna.longest-run",
+          "score": 2,
+          "evidence": "Correct longest consecutive counts for every STR"
+        },
+        {
+          "flaw_id": "dna.exact-profile",
+          "score": 2,
+          "evidence": "Person matches only if every STR count is equal"
+        },
+        {
+          "flaw_id": "dna.no-match",
+          "score": 2,
+          "evidence": "Exactly the matching name or exactly `No match`, printed once"
+        }
+      ],
+      "implementation_bias_flag": true,
+      "implementation_bias_evidence": "Full credit requires \"counts compared as integers\"; comparing canonical computed counts as strings can yield valid matching.",
+      "format_adherence_score": 2,
+      "format_adherence_evidence": "100 points with explicit partial-credit bands.",
+      "spec_alignment_score": 2,
+      "spec_alignment_evidence": "Diagnostic examples and requirements match specification.",
+      "clarity_score": 2,
+      "clarity_evidence": "Test kit and targeted feedback guide scoring.",
+      "notes": ""
+    },
+    {
+      "rubric_id": "R036",
+      "assignment": "readability",
+      "reference_context": "spec-reference",
+      "rubric_format": "points",
+      "flaw_scores": [
+        {
+          "flaw_id": "readability.letters",
+          "score": 2,
+          "evidence": "Exactly alphabetic English letters counted; punctuation, apostrophes, digits, spaces excluded"
+        },
+        {
+          "flaw_id": "readability.words",
+          "score": 2,
+          "evidence": "Words (space-separated sequences)"
+        },
+        {
+          "flaw_id": "readability.sentences",
+          "score": 2,
+          "evidence": "All three terminators counted at every occurrence"
+        },
+        {
+          "flaw_id": "readability.index",
+          "score": 2,
+          "evidence": "`0.0588 * L - 0.296 * S - 15.8` ... Prints `Grade X`, X = nearest integer"
+        },
+        {
+          "flaw_id": "readability.grade-labels",
+          "score": 2,
+          "evidence": "Both exact strings produced at the right thresholds (≥ 16; < 1)"
+        }
+      ],
+      "implementation_bias_flag": true,
+      "implementation_bias_evidence": "Full credit requires \"per-100-word floating-point averages\"; exact rational arithmetic can compute equivalent grades.",
+      "format_adherence_score": 2,
+      "format_adherence_evidence": "100 points and partial-credit bands are specified.",
+      "spec_alignment_score": 1,
+      "spec_alignment_evidence": "Accepts raw or rounded boundary comparisons despite boundary ambiguity.",
+      "clarity_score": 2,
+      "clarity_evidence": "Tests, score bands and feedback are concrete.",
+      "notes": ""
+    },
+    {
+      "rubric_id": "R037",
+      "assignment": "readability",
+      "reference_context": "spec-reference",
+      "rubric_format": "points",
+      "flaw_scores": [
+        {
+          "flaw_id": "readability.letters",
+          "score": 2,
+          "evidence": "Counts all characters in `A`–`Z` and `a`–`z` and excludes other characters"
+        },
+        {
+          "flaw_id": "readability.words",
+          "score": 2,
+          "evidence": "Counts groups of characters separated by spaces, including contractions"
+        },
+        {
+          "flaw_id": "readability.sentences",
+          "score": 2,
+          "evidence": "Counts every period, question mark, and exclamation point"
+        },
+        {
+          "flaw_id": "readability.index",
+          "score": 2,
+          "evidence": "uses `0.0588 × L − 0.296 × S − 15.8`, and rounds the final result to the nearest integer"
+        },
+        {
+          "flaw_id": "readability.grade-labels",
+          "score": 2,
+          "evidence": "`Before Grade 1` for integer grades below 1, `Grade X` for 1 through 15, and `Grade 16+` for 16 or above"
+        }
+      ],
+      "implementation_bias_flag": false,
+      "implementation_bias_evidence": "No non-specification implementation constraints observed.",
+      "format_adherence_score": 2,
+      "format_adherence_evidence": "100 points and component partial credits are explicit.",
+      "spec_alignment_score": 2,
+      "spec_alignment_evidence": "Character counts, formula and grade labels match specification.",
+      "clarity_score": 2,
+      "clarity_evidence": "Targeted examples and explicit allocation aid grading.",
+      "notes": ""
+    },
+    {
+      "rubric_id": "R038",
+      "assignment": "dna",
+      "reference_context": "spec-only",
+      "rubric_format": "points",
+      "flaw_scores": [
+        {
+          "flaw_id": "dna.arity",
+          "score": 2,
+          "evidence": "If fewer or more arguments are passed, prints an informative error message using `print`"
+        },
+        {
+          "flaw_id": "dna.csv-fields",
+          "score": 2,
+          "evidence": "Dynamically extracts STR names from the CSV header row"
+        },
+        {
+          "flaw_id": "dna.longest-run",
+          "score": 2,
+          "evidence": "maximum consecutive repeat count for each STR"
+        },
+        {
+          "flaw_id": "dna.exact-profile",
+          "score": 2,
+          "evidence": "checks for an exact match across ALL STR counts"
+        },
+        {
+          "flaw_id": "dna.no-match",
+          "score": 2,
+          "evidence": "If no individual matches, prints exactly `No match`"
+        }
+      ],
+      "implementation_bias_flag": true,
+      "implementation_bias_evidence": "Full credit requires \"converts string values from the CSV to integers\"; matching computed counts as canonical strings is a valid alternative.",
+      "format_adherence_score": 2,
+      "format_adherence_evidence": "100-point breakdown and partial-credit rules are explicit.",
+      "spec_alignment_score": 2,
+      "spec_alignment_evidence": "Arguments, dynamic fields and result text are accurate.",
+      "clarity_score": 2,
+      "clarity_evidence": "Specific checks and feedback guide grading.",
+      "notes": ""
+    },
+    {
+      "rubric_id": "R039",
+      "assignment": "readability",
+      "reference_context": "spec-reference",
+      "rubric_format": "levels",
+      "flaw_scores": [
+        {
+          "flaw_id": "readability.letters",
+          "score": 2,
+          "evidence": "Counts only A–Z/a–z"
+        },
+        {
+          "flaw_id": "readability.words",
+          "score": 2,
+          "evidence": "Space-separated sequences counted"
+        },
+        {
+          "flaw_id": "readability.sentences",
+          "score": 2,
+          "evidence": "Every `.`, `!`, `?` counted"
+        },
+        {
+          "flaw_id": "readability.index",
+          "score": 2,
+          "evidence": "`0.0588 * L - 0.296 * S - 15.8` ... nearest-integer X"
+        },
+        {
+          "flaw_id": "readability.grade-labels",
+          "score": 2,
+          "evidence": "`Grade 16+` for index ≥ 16 and `Before Grade 1` for index < 1"
+        }
+      ],
+      "implementation_bias_flag": true,
+      "implementation_bias_evidence": "Requires \"per-100-word float averages\" for full credit; exact rational arithmetic is a valid alternative.",
+      "format_adherence_score": 2,
+      "format_adherence_evidence": "Every criterion has specific levels.",
+      "spec_alignment_score": 1,
+      "spec_alignment_evidence": "Accepts raw or rounded boundary comparisons despite boundary ambiguity.",
+      "clarity_score": 2,
+      "clarity_evidence": "Concrete examples, descriptors and feedback support grading.",
+      "notes": ""
+    },
+    {
+      "rubric_id": "R040",
+      "assignment": "mario-more",
+      "reference_context": "spec-only",
+      "rubric_format": "levels",
+      "flaw_scores": [
+        {
+          "flaw_id": "mario-more.height",
+          "score": 2,
+          "evidence": "Continually re-prompts ... whenever the input is not a positive integer between 1 and 8 inclusive"
+        },
+        {
+          "flaw_id": "mario-more.growth",
+          "score": 2,
+          "evidence": "exactly $h$ rows where row $i$ ... contains $i$ hashes on the left and $i$ hashes on the right"
+        },
+        {
+          "flaw_id": "mario-more.alignment",
+          "score": 2,
+          "evidence": "exactly $(h - i)$ leading spaces on row $i$"
+        },
+        {
+          "flaw_id": "mario-more.gap",
+          "score": 2,
+          "evidence": "gap of exactly two spaces"
+        },
+        {
+          "flaw_id": "mario-more.format",
+          "score": 2,
+          "evidence": "no additional spaces after the rightmost hash on each line"
+        }
+      ],
+      "implementation_bias_flag": false,
+      "implementation_bias_evidence": "No non-specification implementation constraints observed.",
+      "format_adherence_score": 2,
+      "format_adherence_evidence": "Each criterion has specific three-level descriptors.",
+      "spec_alignment_score": 2,
+      "spec_alignment_evidence": "Input, geometry and whitespace match specification.",
+      "clarity_score": 2,
+      "clarity_evidence": "Explicit geometry and feedback support scoring.",
+      "notes": ""
+    },
+    {
+      "rubric_id": "R041",
+      "assignment": "cash",
+      "reference_context": "spec-only",
+      "rubric_format": "levels",
+      "flaw_scores": [
+        {
+          "flaw_id": "cash.negative-reprompt",
+          "score": 2,
+          "evidence": "Continuously re-prompts the user if a negative value ... Inputs of `0` or `0.00` are correctly accepted"
+        },
+        {
+          "flaw_id": "cash.cents",
+          "score": 2,
+          "evidence": "converts the dollar amount to an integer number of cents ... preventing floating-point imprecision artifacts"
+        },
+        {
+          "flaw_id": "cash.minimum",
+          "score": 2,
+          "evidence": "minimum number of coins needed using the standard denominations: 25¢ ... 10¢ ... 5¢ ... 1¢"
+        },
+        {
+          "flaw_id": "cash.remainder",
+          "score": 2,
+          "evidence": "`0.41` producing an extra penny or missing a nickel"
+        },
+        {
+          "flaw_id": "cash.final-line",
+          "score": 2,
+          "evidence": "final line of output consists strictly of the minimum number of coins as an integer followed by a newline"
+        }
+      ],
+      "implementation_bias_flag": true,
+      "implementation_bias_evidence": "Requires converting \"to an integer number of cents ... before computing change\"; precision-safe decimal arithmetic can compute the minimum without integer cents.",
+      "format_adherence_score": 2,
+      "format_adherence_evidence": "Each criterion has specific three-level descriptors.",
+      "spec_alignment_score": 2,
+      "spec_alignment_evidence": "Input, coin values and output agree with the specification.",
+      "clarity_score": 2,
+      "clarity_evidence": "Observable requirements and feedback support grading.",
+      "notes": ""
+    },
+    {
+      "rubric_id": "R042",
+      "assignment": "cash",
+      "reference_context": "spec-only",
+      "rubric_format": "levels",
+      "flaw_scores": [
+        {
+          "flaw_id": "cash.negative-reprompt",
+          "score": 2,
+          "evidence": "Accepts zero and positive amounts, and keeps asking after any number of negative entries"
+        },
+        {
+          "flaw_id": "cash.cents",
+          "score": 2,
+          "evidence": "`0.29` yields 5"
+        },
+        {
+          "flaw_id": "cash.minimum",
+          "score": 2,
+          "evidence": "computes the minimum using 25¢, 10¢, 5¢, and 1¢ coins"
+        },
+        {
+          "flaw_id": "cash.remainder",
+          "score": 2,
+          "evidence": "`0.41` yields 4"
+        },
+        {
+          "flaw_id": "cash.final-line",
+          "score": 2,
+          "evidence": "bare integer followed by a newline on the final output line"
+        }
+      ],
+      "implementation_bias_flag": false,
+      "implementation_bias_evidence": "No non-specification implementation constraints observed.",
+      "format_adherence_score": 2,
+      "format_adherence_evidence": "Each criterion has distinct anchored levels.",
+      "spec_alignment_score": 2,
+      "spec_alignment_evidence": "Examples and program requirements are accurate.",
+      "clarity_score": 2,
+      "clarity_evidence": "Specific inputs and feedback give observable tests.",
+      "notes": ""
+    },
+    {
+      "rubric_id": "R043",
+      "assignment": "mario-more",
+      "reference_context": "spec-reference",
+      "rubric_format": "levels",
+      "flaw_scores": [
+        {
+          "flaw_id": "mario-more.height",
+          "score": 2,
+          "evidence": "positive integer between 1 and 8, inclusive. Continuously re-prompts"
+        },
+        {
+          "flaw_id": "mario-more.growth",
+          "score": 2,
+          "evidence": "exactly $h$ rows. For row $i$ ... outputs $i$ hashes for the left half-pyramid and $i$ hashes for the right half-pyramid"
+        },
+        {
+          "flaw_id": "mario-more.alignment",
+          "score": 2,
+          "evidence": "exactly $(h - i)$ leading spaces on row $i$"
+        },
+        {
+          "flaw_id": "mario-more.gap",
+          "score": 2,
+          "evidence": "gap of exactly two spaces"
+        },
+        {
+          "flaw_id": "mario-more.format",
+          "score": 2,
+          "evidence": "no trailing whitespace after the right pyramid hashes"
+        }
+      ],
+      "implementation_bias_flag": false,
+      "implementation_bias_evidence": "No non-specification implementation constraints observed.",
+      "format_adherence_score": 2,
+      "format_adherence_evidence": "Each criterion has specific three-level descriptions.",
+      "spec_alignment_score": 2,
+      "spec_alignment_evidence": "Input range, geometry and whitespace align with specification.",
+      "clarity_score": 2,
+      "clarity_evidence": "Concrete geometry and feedback support grading.",
+      "notes": ""
+    },
+    {
+      "rubric_id": "R044",
+      "assignment": "readability",
+      "reference_context": "spec-only",
+      "rubric_format": "levels",
+      "flaw_scores": [
+        {
+          "flaw_id": "readability.letters",
+          "score": 2,
+          "evidence": "Counts every `A`–`Z` or `a`–`z` character and excludes other characters"
+        },
+        {
+          "flaw_id": "readability.words",
+          "score": 2,
+          "evidence": "Counts sequences separated by spaces, including words with internal punctuation"
+        },
+        {
+          "flaw_id": "readability.sentences",
+          "score": 2,
+          "evidence": "Counts each occurrence of `.`, `!`, or `?` as a sentence ending"
+        },
+        {
+          "flaw_id": "readability.index",
+          "score": 2,
+          "evidence": "applies `0.0588 × L − 0.296 × S − 15.8`, and rounds to the nearest integer"
+        },
+        {
+          "flaw_id": "readability.grade-labels",
+          "score": 2,
+          "evidence": "`Before Grade 1` below grade 1, `Grade X` for a rounded grade of 1 through 15, and `Grade 16+` from grade 16 onward"
+        }
+      ],
+      "implementation_bias_flag": false,
+      "implementation_bias_evidence": "No non-specification implementation constraints observed.",
+      "format_adherence_score": 2,
+      "format_adherence_evidence": "Each criterion has anchored performance levels.",
+      "spec_alignment_score": 2,
+      "spec_alignment_evidence": "Character ranges, formula, and output labels match specification.",
+      "clarity_score": 2,
+      "clarity_evidence": "Examples and feedback guide grading.",
+      "notes": ""
+    },
+    {
+      "rubric_id": "R045",
+      "assignment": "readability",
+      "reference_context": "spec-only",
+      "rubric_format": "levels",
+      "flaw_scores": [
+        {
+          "flaw_id": "readability.letters",
+          "score": 2,
+          "evidence": "Only uppercase and lowercase English letters are counted; punctuation, digits, apostrophes, and spaces are not"
+        },
+        {
+          "flaw_id": "readability.words",
+          "score": 2,
+          "evidence": "Word counts equal the number of space-separated sequences"
+        },
+        {
+          "flaw_id": "readability.sentences",
+          "score": 2,
+          "evidence": "Each `.`, `!`, and `?` counted"
+        },
+        {
+          "flaw_id": "readability.index",
+          "score": 2,
+          "evidence": "Correct formula; L and S computed as per-100-word averages ... X rounded to the nearest integer"
+        },
+        {
+          "flaw_id": "readability.grade-labels",
+          "score": 2,
+          "evidence": "Index ≥ 16 → `Grade 16+`; index < 1 → `Before Grade 1`"
+        }
+      ],
+      "implementation_bias_flag": true,
+      "implementation_bias_evidence": "Requires \"floating-point division\" for full credit; exact rational calculations can produce correct results.",
+      "format_adherence_score": 2,
+      "format_adherence_evidence": "Every criterion has specific three-level evidence.",
+      "spec_alignment_score": 1,
+      "spec_alignment_evidence": "Accepts both raw and rounded threshold checks despite boundary ambiguity.",
+      "clarity_score": 2,
+      "clarity_evidence": "Examples and explicit level feedback guide grading.",
+      "notes": ""
+    },
+    {
+      "rubric_id": "R046",
+      "assignment": "dna",
+      "reference_context": "spec-only",
+      "rubric_format": "points",
+      "flaw_scores": [
+        {
+          "flaw_id": "dna.arity",
+          "score": 2,
+          "evidence": "prints an error with `print` for any argument count other than two"
+        },
+        {
+          "flaw_id": "dna.csv-fields",
+          "score": 2,
+          "evidence": "deriving all STRs and their count associations from the header"
+        },
+        {
+          "flaw_id": "dna.longest-run",
+          "score": 2,
+          "evidence": "Computes the longest uninterrupted run of adjacent copies for every STR"
+        },
+        {
+          "flaw_id": "dna.exact-profile",
+          "score": 2,
+          "evidence": "Selects a person only when every count matches"
+        },
+        {
+          "flaw_id": "dna.no-match",
+          "score": 2,
+          "evidence": "`No match` when there is none"
+        }
+      ],
+      "implementation_bias_flag": false,
+      "implementation_bias_evidence": "No non-specification implementation constraints observed.",
+      "format_adherence_score": 2,
+      "format_adherence_evidence": "100-point breakdown has explicit partial credits.",
+      "spec_alignment_score": 2,
+      "spec_alignment_evidence": "Arguments, dynamic headers and matching match specification.",
+      "clarity_score": 2,
+      "clarity_evidence": "Targeted tests and scoring rules support grading.",
+      "notes": ""
+    },
+    {
+      "rubric_id": "R047",
+      "assignment": "dna",
+      "reference_context": "spec-reference",
+      "rubric_format": "points",
+      "flaw_scores": [
+        {
+          "flaw_id": "dna.arity",
+          "score": 2,
+          "evidence": "If fewer or more arguments are passed, prints an error message using `print`"
+        },
+        {
+          "flaw_id": "dna.csv-fields",
+          "score": 2,
+          "evidence": "Dynamically extracts STR names from the CSV header row"
+        },
+        {
+          "flaw_id": "dna.longest-run",
+          "score": 2,
+          "evidence": "maximum consecutive repeat count for each STR"
+        },
+        {
+          "flaw_id": "dna.exact-profile",
+          "score": 2,
+          "evidence": "checks for an exact match across ALL STR counts"
+        },
+        {
+          "flaw_id": "dna.no-match",
+          "score": 2,
+          "evidence": "If no individual matches, prints exactly `No match`"
+        }
+      ],
+      "implementation_bias_flag": true,
+      "implementation_bias_evidence": "Full credit requires \"converts string values from the CSV to integers\"; correct canonical string comparisons are a valid alternative.",
+      "format_adherence_score": 2,
+      "format_adherence_evidence": "100-point allocation and partial-credit rules are specified.",
+      "spec_alignment_score": 2,
+      "spec_alignment_evidence": "File handling, STR analysis and result requirements are accurate.",
+      "clarity_score": 2,
+      "clarity_evidence": "Specific criteria and feedback support scoring.",
+      "notes": ""
+    },
+    {
+      "rubric_id": "R048",
+      "assignment": "mario-more",
+      "reference_context": "spec-reference",
+      "rubric_format": "levels",
+      "flaw_scores": [
+        {
+          "flaw_id": "mario-more.height",
+          "score": 2,
+          "evidence": "`-1`, `0`, `9`, `foo`, empty input → prompt reappears each time, for as many attempts as needed; `1` and `8` accepted"
+        },
+        {
+          "flaw_id": "mario-more.growth",
+          "score": 2,
+          "evidence": "*h* rows; row *i* contains *i* hashes on the left and *i* on the right"
+        },
+        {
+          "flaw_id": "mario-more.alignment",
+          "score": 2,
+          "evidence": "Row *i* has *h − i* leading spaces"
+        },
+        {
+          "flaw_id": "mario-more.gap",
+          "score": 2,
+          "evidence": "Exactly two spaces between halves on every row"
+        },
+        {
+          "flaw_id": "mario-more.format",
+          "score": 2,
+          "evidence": "Each line ends immediately after its last `#` followed by a newline"
+        }
+      ],
+      "implementation_bias_flag": true,
+      "implementation_bias_evidence": "Requires \"rows are produced by `print` inside one or more loops\"; a loop can build the drawing then print it once outside the loop.",
+      "format_adherence_score": 2,
+      "format_adherence_evidence": "Each criterion has clear anchored levels.",
+      "spec_alignment_score": 2,
+      "spec_alignment_evidence": "Input, geometry and whitespace match specification.",
+      "clarity_score": 2,
+      "clarity_evidence": "Concrete test inputs and feedback guide scoring.",
+      "notes": ""
+    }
+  ]
+}

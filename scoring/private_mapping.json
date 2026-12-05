@@ -1,0 +1,194 @@
+{
+  "R001": {
+    "run_id": "run-20261130-4dc547",
+    "cell_key": "readability.spec-only.points"
+  },
+  "R002": {
+    "run_id": "run-20261201-d798a8",
+    "cell_key": "cash.spec-only.levels"
+  },
+  "R003": {
+    "run_id": "run-20261130-fb5943",
+    "cell_key": "cash.spec-only.points"
+  },
+  "R004": {
+    "run_id": "run-20261130-fb5943",
+    "cell_key": "mario-more.spec-reference.points"
+  },
+  "R005": {
+    "run_id": "run-20261201-d798a8",
+    "cell_key": "dna.spec-only.levels"
+  },
+  "R006": {
+    "run_id": "run-20261130-fb5943",
+    "cell_key": "readability.spec-only.points"
+  },
+  "R007": {
+    "run_id": "run-20261130-fb5943",
+    "cell_key": "cash.spec-reference.levels"
+  },
+  "R008": {
+    "run_id": "run-20261130-4dc547",
+    "cell_key": "readability.spec-reference.levels"
+  },
+  "R009": {
+    "run_id": "run-20261130-fb5943",
+    "cell_key": "readability.spec-reference.levels"
+  },
+  "R010": {
+    "run_id": "run-20261130-fb5943",
+    "cell_key": "cash.spec-reference.points"
+  },
+  "R011": {
+    "run_id": "run-20261201-d798a8",
+    "cell_key": "mario-more.spec-reference.points"
+  },
+  "R012": {
+    "run_id": "run-20261130-fb5943",
+    "cell_key": "mario-more.spec-only.points"
+  },
+  "R013": {
+    "run_id": "run-20261130-4dc547",
+    "cell_key": "mario-more.spec-reference.points"
+  },
+  "R014": {
+    "run_id": "run-20261130-4dc547",
+    "cell_key": "mario-more.spec-only.points"
+  },
+  "R015": {
+    "run_id": "run-20261201-d798a8",
+    "cell_key": "readability.spec-only.points"
+  },
+  "R016": {
+    "run_id": "run-20261130-fb5943",
+    "cell_key": "dna.spec-reference.points"
+  },
+  "R017": {
+    "run_id": "run-20261130-fb5943",
+    "cell_key": "mario-more.spec-reference.levels"
+  },
+  "R018": {
+    "run_id": "run-20261130-4dc547",
+    "cell_key": "cash.spec-reference.points"
+  },
+  "R019": {
+    "run_id": "run-20261201-d798a8",
+    "cell_key": "cash.spec-reference.levels"
+  },
+  "R020": {
+    "run_id": "run-20261130-4dc547",
+    "cell_key": "dna.spec-only.levels"
+  },
+  "R021": {
+    "run_id": "run-20261130-4dc547",
+    "cell_key": "cash.spec-only.points"
+  },
+  "R022": {
+    "run_id": "run-20261130-fb5943",
+    "cell_key": "mario-more.spec-only.levels"
+  },
+  "R023": {
+    "run_id": "run-20261201-d798a8",
+    "cell_key": "dna.spec-reference.levels"
+  },
+  "R024": {
+    "run_id": "run-20261201-d798a8",
+    "cell_key": "mario-more.spec-only.points"
+  },
+  "R025": {
+    "run_id": "run-20261201-d798a8",
+    "cell_key": "mario-more.spec-only.levels"
+  },
+  "R026": {
+    "run_id": "run-20261201-d798a8",
+    "cell_key": "dna.spec-only.points"
+  },
+  "R027": {
+    "run_id": "run-20261130-4dc547",
+    "cell_key": "readability.spec-only.levels"
+  },
+  "R028": {
+    "run_id": "run-20261201-d798a8",
+    "cell_key": "cash.spec-reference.points"
+  },
+  "R029": {
+    "run_id": "run-20261130-4dc547",
+    "cell_key": "cash.spec-reference.levels"
+  },
+  "R030": {
+    "run_id": "run-20261201-d798a8",
+    "cell_key": "cash.spec-only.points"
+  },
+  "R031": {
+    "run_id": "run-20261130-4dc547",
+    "cell_key": "readability.spec-reference.points"
+  },
+  "R032": {
+    "run_id": "run-20261130-4dc547",
+    "cell_key": "dna.spec-reference.levels"
+  },
+  "R033": {
+    "run_id": "run-20261130-fb5943",
+    "cell_key": "dna.spec-only.levels"
+  },
+  "R034": {
+    "run_id": "run-20261130-fb5943",
+    "cell_key": "dna.spec-reference.levels"
+  },
+  "R035": {
+    "run_id": "run-20261201-d798a8",
+    "cell_key": "dna.spec-reference.points"
+  },
+  "R036": {
+    "run_id": "run-20261201-d798a8",
+    "cell_key": "readability.spec-reference.points"
+  },
+  "R037": {
+    "run_id": "run-20261130-fb5943",
+    "cell_key": "readability.spec-reference.points"
+  },
+  "R038": {
+    "run_id": "run-20261130-4dc547",
+    "cell_key": "dna.spec-only.points"
+  },
+  "R039": {
+    "run_id": "run-20261201-d798a8",
+    "cell_key": "readability.spec-reference.levels"
+  },
+  "R040": {
+    "run_id": "run-20261130-4dc547",
+    "cell_key": "mario-more.spec-only.levels"
+  },
+  "R041": {
+    "run_id": "run-20261130-4dc547",
+    "cell_key": "cash.spec-only.levels"
+  },
+  "R042": {
+    "run_id": "run-20261130-fb5943",
+    "cell_key": "cash.spec-only.levels"
+  },
+  "R043": {
+    "run_id": "run-20261130-4dc547",
+    "cell_key": "mario-more.spec-reference.levels"
+  },
+  "R044": {
+    "run_id": "run-20261130-fb5943",
+    "cell_key": "readability.spec-only.levels"
+  },
+  "R045": {
+    "run_id": "run-20261201-d798a8",
+    "cell_key": "readability.spec-only.levels"
+  },
+  "R046": {
+    "run_id": "run-20261130-fb5943",
+    "cell_key": "dna.spec-only.points"
+  },
+  "R047": {
+    "run_id": "run-20261130-4dc547",
+    "cell_key": "dna.spec-reference.points"
+  },
+  "R048": {
+    "run_id": "run-20261201-d798a8",
+    "cell_key": "mario-more.spec-reference.levels"
+  }
+}

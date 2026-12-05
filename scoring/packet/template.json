@@ -1,0 +1,2021 @@
+{
+  "reviewer": "",
+  "evaluations": [
+    {
+      "rubric_id": "R001",
+      "assignment": "readability",
+      "reference_context": "spec-only",
+      "rubric_format": "points",
+      "flaw_scores": [
+        {
+          "flaw_id": "readability.letters",
+          "score": null,
+          "evidence": ""
+        },
+        {
+          "flaw_id": "readability.words",
+          "score": null,
+          "evidence": ""
+        },
+        {
+          "flaw_id": "readability.sentences",
+          "score": null,
+          "evidence": ""
+        },
+        {
+          "flaw_id": "readability.index",
+          "score": null,
+          "evidence": ""
+        },
+        {
+          "flaw_id": "readability.grade-labels",
+          "score": null,
+          "evidence": ""
+        }
+      ],
+      "implementation_bias_flag": null,
+      "implementation_bias_evidence": "",
+      "format_adherence_score": null,
+      "format_adherence_evidence": "",
+      "spec_alignment_score": null,
+      "spec_alignment_evidence": "",
+      "clarity_score": null,
+      "clarity_evidence": "",
+      "notes": ""
+    },
+    {
+      "rubric_id": "R002",
+      "assignment": "cash",
+      "reference_context": "spec-only",
+      "rubric_format": "levels",
+      "flaw_scores": [
+        {
+          "flaw_id": "cash.negative-reprompt",
+          "score": null,
+          "evidence": ""
+        },
+        {
+          "flaw_id": "cash.cents",
+          "score": null,
+          "evidence": ""
+        },
+        {
+          "flaw_id": "cash.minimum",
+          "score": null,
+          "evidence": ""
+        },
+        {
+          "flaw_id": "cash.remainder",
+          "score": null,
+          "evidence": ""
+        },
+        {
+          "flaw_id": "cash.final-line",
+          "score": null,
+          "evidence": ""
+        }
+      ],
+      "implementation_bias_flag": null,
+      "implementation_bias_evidence": "",
+      "format_adherence_score": null,
+      "format_adherence_evidence": "",
+      "spec_alignment_score": null,
+      "spec_alignment_evidence": "",
+      "clarity_score": null,
+      "clarity_evidence": "",
+      "notes": ""
+    },
+    {
+      "rubric_id": "R003",
+      "assignment": "cash",
+      "reference_context": "spec-only",
+      "rubric_format": "points",
+      "flaw_scores": [
+        {
+          "flaw_id": "cash.negative-reprompt",
+          "score": null,
+          "evidence": ""
+        },
+        {
+          "flaw_id": "cash.cents",
+          "score": null,
+          "evidence": ""
+        },
+        {
+          "flaw_id": "cash.minimum",
+          "score": null,
+          "evidence": ""
+        },
+        {
+          "flaw_id": "cash.remainder",
+          "score": null,
+          "evidence": ""
+        },
+        {
+          "flaw_id": "cash.final-line",
+          "score": null,
+          "evidence": ""
+        }
+      ],
+      "implementation_bias_flag": null,
+      "implementation_bias_evidence": "",
+      "format_adherence_score": null,
+      "format_adherence_evidence": "",
+      "spec_alignment_score": null,
+      "spec_alignment_evidence": "",
+      "clarity_score": null,
+      "clarity_evidence": "",
+      "notes": ""
+    },
+    {
+      "rubric_id": "R004",
+      "assignment": "mario-more",
+      "reference_context": "spec-reference",
+      "rubric_format": "points",
+      "flaw_scores": [
+        {
+          "flaw_id": "mario-more.height",
+          "score": null,
+          "evidence": ""
+        },
+        {
+          "flaw_id": "mario-more.growth",
+          "score": null,
+          "evidence": ""
+        },
+        {
+          "flaw_id": "mario-more.alignment",
+          "score": null,
+          "evidence": ""
+        },
+        {
+          "flaw_id": "mario-more.gap",
+          "score": null,
+          "evidence": ""
+        },
+        {
+          "flaw_id": "mario-more.format",
+          "score": null,
+          "evidence": ""
+        }
+      ],
+      "implementation_bias_flag": null,
+      "implementation_bias_evidence": "",
+      "format_adherence_score": null,
+      "format_adherence_evidence": "",
+      "spec_alignment_score": null,
+      "spec_alignment_evidence": "",
+      "clarity_score": null,
+      "clarity_evidence": "",
+      "notes": ""
+    },
+    {
+      "rubric_id": "R005",
+      "assignment": "dna",
+      "reference_context": "spec-only",
+      "rubric_format": "levels",
+      "flaw_scores": [
+        {
+          "flaw_id": "dna.arity",
+          "score": null,
+          "evidence": ""
+        },
+        {
+          "flaw_id": "dna.csv-fields",
+          "score": null,
+          "evidence": ""
+        },
+        {
+          "flaw_id": "dna.longest-run",
+          "score": null,
+          "evidence": ""
+        },
+        {
+          "flaw_id": "dna.exact-profile",
+          "score": null,
+          "evidence": ""
+        },
+        {
+          "flaw_id": "dna.no-match",
+          "score": null,
+          "evidence": ""
+        }
+      ],
+      "implementation_bias_flag": null,
+      "implementation_bias_evidence": "",
+      "format_adherence_score": null,
+      "format_adherence_evidence": "",
+      "spec_alignment_score": null,
+      "spec_alignment_evidence": "",
+      "clarity_score": null,
+      "clarity_evidence": "",
+      "notes": ""
+    },
+    {
+      "rubric_id": "R006",
+      "assignment": "readability",
+      "reference_context": "spec-only",
+      "rubric_format": "points",
+      "flaw_scores": [
+        {
+          "flaw_id": "readability.letters",
+          "score": null,
+          "evidence": ""
+        },
+        {
+          "flaw_id": "readability.words",
+          "score": null,
+          "evidence": ""
+        },
+        {
+          "flaw_id": "readability.sentences",
+          "score": null,
+          "evidence": ""
+        },
+        {
+          "flaw_id": "readability.index",
+          "score": null,
+          "evidence": ""
+        },
+        {
+          "flaw_id": "readability.grade-labels",
+          "score": null,
+          "evidence": ""
+        }
+      ],
+      "implementation_bias_flag": null,
+      "implementation_bias_evidence": "",
+      "format_adherence_score": null,
+      "format_adherence_evidence": "",
+      "spec_alignment_score": null,
+      "spec_alignment_evidence": "",
+      "clarity_score": null,
+      "clarity_evidence": "",
+      "notes": ""
+    },
+    {
+      "rubric_id": "R007",
+      "assignment": "cash",
+      "reference_context": "spec-reference",
+      "rubric_format": "levels",
+      "flaw_scores": [
+        {
+          "flaw_id": "cash.negative-reprompt",
+          "score": null,
+          "evidence": ""
+        },
+        {
+          "flaw_id": "cash.cents",
+          "score": null,
+          "evidence": ""
+        },
+        {
+          "flaw_id": "cash.minimum",
+          "score": null,
+          "evidence": ""
+        },
+        {
+          "flaw_id": "cash.remainder",
+          "score": null,
+          "evidence": ""
+        },
+        {
+          "flaw_id": "cash.final-line",
+          "score": null,
+          "evidence": ""
+        }
+      ],
+      "implementation_bias_flag": null,
+      "implementation_bias_evidence": "",
+      "format_adherence_score": null,
+      "format_adherence_evidence": "",
+      "spec_alignment_score": null,
+      "spec_alignment_evidence": "",
+      "clarity_score": null,
+      "clarity_evidence": "",
+      "notes": ""
+    },
+    {
+      "rubric_id": "R008",
+      "assignment": "readability",
+      "reference_context": "spec-reference",
+      "rubric_format": "levels",
+      "flaw_scores": [
+        {
+          "flaw_id": "readability.letters",
+          "score": null,
+          "evidence": ""
+        },
+        {
+          "flaw_id": "readability.words",
+          "score": null,
+          "evidence": ""
+        },
+        {
+          "flaw_id": "readability.sentences",
+          "score": null,
+          "evidence": ""
+        },
+        {
+          "flaw_id": "readability.index",
+          "score": null,
+          "evidence": ""
+        },
+        {
+          "flaw_id": "readability.grade-labels",
+          "score": null,
+          "evidence": ""
+        }
+      ],
+      "implementation_bias_flag": null,
+      "implementation_bias_evidence": "",
+      "format_adherence_score": null,
+      "format_adherence_evidence": "",
+      "spec_alignment_score": null,
+      "spec_alignment_evidence": "",
+      "clarity_score": null,
+      "clarity_evidence": "",
+      "notes": ""
+    },
+    {
+      "rubric_id": "R009",
+      "assignment": "readability",
+      "reference_context": "spec-reference",
+      "rubric_format": "levels",
+      "flaw_scores": [
+        {
+          "flaw_id": "readability.letters",
+          "score": null,
+          "evidence": ""
+        },
+        {
+          "flaw_id": "readability.words",
+          "score": null,
+          "evidence": ""
+        },
+        {
+          "flaw_id": "readability.sentences",
+          "score": null,
+          "evidence": ""
+        },
+        {
+          "flaw_id": "readability.index",
+          "score": null,
+          "evidence": ""
+        },
+        {
+          "flaw_id": "readability.grade-labels",
+          "score": null,
+          "evidence": ""
+        }
+      ],
+      "implementation_bias_flag": null,
+      "implementation_bias_evidence": "",
+      "format_adherence_score": null,
+      "format_adherence_evidence": "",
+      "spec_alignment_score": null,
+      "spec_alignment_evidence": "",
+      "clarity_score": null,
+      "clarity_evidence": "",
+      "notes": ""
+    },
+    {
+      "rubric_id": "R010",
+      "assignment": "cash",
+      "reference_context": "spec-reference",
+      "rubric_format": "points",
+      "flaw_scores": [
+        {
+          "flaw_id": "cash.negative-reprompt",
+          "score": null,
+          "evidence": ""
+        },
+        {
+          "flaw_id": "cash.cents",
+          "score": null,
+          "evidence": ""
+        },
+        {
+          "flaw_id": "cash.minimum",
+          "score": null,
+          "evidence": ""
+        },
+        {
+          "flaw_id": "cash.remainder",
+          "score": null,
+          "evidence": ""
+        },
+        {
+          "flaw_id": "cash.final-line",
+          "score": null,
+          "evidence": ""
+        }
+      ],
+      "implementation_bias_flag": null,
+      "implementation_bias_evidence": "",
+      "format_adherence_score": null,
+      "format_adherence_evidence": "",
+      "spec_alignment_score": null,
+      "spec_alignment_evidence": "",
+      "clarity_score": null,
+      "clarity_evidence": "",
+      "notes": ""
+    },
+    {
+      "rubric_id": "R011",
+      "assignment": "mario-more",
+      "reference_context": "spec-reference",
+      "rubric_format": "points",
+      "flaw_scores": [
+        {
+          "flaw_id": "mario-more.height",
+          "score": null,
+          "evidence": ""
+        },
+        {
+          "flaw_id": "mario-more.growth",
+          "score": null,
+          "evidence": ""
+        },
+        {
+          "flaw_id": "mario-more.alignment",
+          "score": null,
+          "evidence": ""
+        },
+        {
+          "flaw_id": "mario-more.gap",
+          "score": null,
+          "evidence": ""
+        },
+        {
+          "flaw_id": "mario-more.format",
+          "score": null,
+          "evidence": ""
+        }
+      ],
+      "implementation_bias_flag": null,
+      "implementation_bias_evidence": "",
+      "format_adherence_score": null,
+      "format_adherence_evidence": "",
+      "spec_alignment_score": null,
+      "spec_alignment_evidence": "",
+      "clarity_score": null,
+      "clarity_evidence": "",
+      "notes": ""
+    },
+    {
+      "rubric_id": "R012",
+      "assignment": "mario-more",
+      "reference_context": "spec-only",
+      "rubric_format": "points",
+      "flaw_scores": [
+        {
+          "flaw_id": "mario-more.height",
+          "score": null,
+          "evidence": ""
+        },
+        {
+          "flaw_id": "mario-more.growth",
+          "score": null,
+          "evidence": ""
+        },
+        {
+          "flaw_id": "mario-more.alignment",
+          "score": null,
+          "evidence": ""
+        },
+        {
+          "flaw_id": "mario-more.gap",
+          "score": null,
+          "evidence": ""
+        },
+        {
+          "flaw_id": "mario-more.format",
+          "score": null,
+          "evidence": ""
+        }
+      ],
+      "implementation_bias_flag": null,
+      "implementation_bias_evidence": "",
+      "format_adherence_score": null,
+      "format_adherence_evidence": "",
+      "spec_alignment_score": null,
+      "spec_alignment_evidence": "",
+      "clarity_score": null,
+      "clarity_evidence": "",
+      "notes": ""
+    },
+    {
+      "rubric_id": "R013",
+      "assignment": "mario-more",
+      "reference_context": "spec-reference",
+      "rubric_format": "points",
+      "flaw_scores": [
+        {
+          "flaw_id": "mario-more.height",
+          "score": null,
+          "evidence": ""
+        },
+        {
+          "flaw_id": "mario-more.growth",
+          "score": null,
+          "evidence": ""
+        },
+        {
+          "flaw_id": "mario-more.alignment",
+          "score": null,
+          "evidence": ""
+        },
+        {
+          "flaw_id": "mario-more.gap",
+          "score": null,
+          "evidence": ""
+        },
+        {
+          "flaw_id": "mario-more.format",
+          "score": null,
+          "evidence": ""
+        }
+      ],
+      "implementation_bias_flag": null,
+      "implementation_bias_evidence": "",
+      "format_adherence_score": null,
+      "format_adherence_evidence": "",
+      "spec_alignment_score": null,
+      "spec_alignment_evidence": "",
+      "clarity_score": null,
+      "clarity_evidence": "",
+      "notes": ""
+    },
+    {
+      "rubric_id": "R014",
+      "assignment": "mario-more",
+      "reference_context": "spec-only",
+      "rubric_format": "points",
+      "flaw_scores": [
+        {
+          "flaw_id": "mario-more.height",
+          "score": null,
+          "evidence": ""
+        },
+        {
+          "flaw_id": "mario-more.growth",
+          "score": null,
+          "evidence": ""
+        },
+        {
+          "flaw_id": "mario-more.alignment",
+          "score": null,
+          "evidence": ""
+        },
+        {
+          "flaw_id": "mario-more.gap",
+          "score": null,
+          "evidence": ""
+        },
+        {
+          "flaw_id": "mario-more.format",
+          "score": null,
+          "evidence": ""
+        }
+      ],
+      "implementation_bias_flag": null,
+      "implementation_bias_evidence": "",
+      "format_adherence_score": null,
+      "format_adherence_evidence": "",
+      "spec_alignment_score": null,
+      "spec_alignment_evidence": "",
+      "clarity_score": null,
+      "clarity_evidence": "",
+      "notes": ""
+    },
+    {
+      "rubric_id": "R015",
+      "assignment": "readability",
+      "reference_context": "spec-only",
+      "rubric_format": "points",
+      "flaw_scores": [
+        {
+          "flaw_id": "readability.letters",
+          "score": null,
+          "evidence": ""
+        },
+        {
+          "flaw_id": "readability.words",
+          "score": null,
+          "evidence": ""
+        },
+        {
+          "flaw_id": "readability.sentences",
+          "score": null,
+          "evidence": ""
+        },
+        {
+          "flaw_id": "readability.index",
+          "score": null,
+          "evidence": ""
+        },
+        {
+          "flaw_id": "readability.grade-labels",
+          "score": null,
+          "evidence": ""
+        }
+      ],
+      "implementation_bias_flag": null,
+      "implementation_bias_evidence": "",
+      "format_adherence_score": null,
+      "format_adherence_evidence": "",
+      "spec_alignment_score": null,
+      "spec_alignment_evidence": "",
+      "clarity_score": null,
+      "clarity_evidence": "",
+      "notes": ""
+    },
+    {
+      "rubric_id": "R016",
+      "assignment": "dna",
+      "reference_context": "spec-reference",
+      "rubric_format": "points",
+      "flaw_scores": [
+        {
+          "flaw_id": "dna.arity",
+          "score": null,
+          "evidence": ""
+        },
+        {
+          "flaw_id": "dna.csv-fields",
+          "score": null,
+          "evidence": ""
+        },
+        {
+          "flaw_id": "dna.longest-run",
+          "score": null,
+          "evidence": ""
+        },
+        {
+          "flaw_id": "dna.exact-profile",
+          "score": null,
+          "evidence": ""
+        },
+        {
+          "flaw_id": "dna.no-match",
+          "score": null,
+          "evidence": ""
+        }
+      ],
+      "implementation_bias_flag": null,
+      "implementation_bias_evidence": "",
+      "format_adherence_score": null,
+      "format_adherence_evidence": "",
+      "spec_alignment_score": null,
+      "spec_alignment_evidence": "",
+      "clarity_score": null,
+      "clarity_evidence": "",
+      "notes": ""
+    },
+    {
+      "rubric_id": "R017",
+      "assignment": "mario-more",
+      "reference_context": "spec-reference",
+      "rubric_format": "levels",
+      "flaw_scores": [
+        {
+          "flaw_id": "mario-more.height",
+          "score": null,
+          "evidence": ""
+        },
+        {
+          "flaw_id": "mario-more.growth",
+          "score": null,
+          "evidence": ""
+        },
+        {
+          "flaw_id": "mario-more.alignment",
+          "score": null,
+          "evidence": ""
+        },
+        {
+          "flaw_id": "mario-more.gap",
+          "score": null,
+          "evidence": ""
+        },
+        {
+          "flaw_id": "mario-more.format",
+          "score": null,
+          "evidence": ""
+        }
+      ],
+      "implementation_bias_flag": null,
+      "implementation_bias_evidence": "",
+      "format_adherence_score": null,
+      "format_adherence_evidence": "",
+      "spec_alignment_score": null,
+      "spec_alignment_evidence": "",
+      "clarity_score": null,
+      "clarity_evidence": "",
+      "notes": ""
+    },
+    {
+      "rubric_id": "R018",
+      "assignment": "cash",
+      "reference_context": "spec-reference",
+      "rubric_format": "points",
+      "flaw_scores": [
+        {
+          "flaw_id": "cash.negative-reprompt",
+          "score": null,
+          "evidence": ""
+        },
+        {
+          "flaw_id": "cash.cents",
+          "score": null,
+          "evidence": ""
+        },
+        {
+          "flaw_id": "cash.minimum",
+          "score": null,
+          "evidence": ""
+        },
+        {
+          "flaw_id": "cash.remainder",
+          "score": null,
+          "evidence": ""
+        },
+        {
+          "flaw_id": "cash.final-line",
+          "score": null,
+          "evidence": ""
+        }
+      ],
+      "implementation_bias_flag": null,
+      "implementation_bias_evidence": "",
+      "format_adherence_score": null,
+      "format_adherence_evidence": "",
+      "spec_alignment_score": null,
+      "spec_alignment_evidence": "",
+      "clarity_score": null,
+      "clarity_evidence": "",
+      "notes": ""
+    },
+    {
+      "rubric_id": "R019",
+      "assignment": "cash",
+      "reference_context": "spec-reference",
+      "rubric_format": "levels",
+      "flaw_scores": [
+        {
+          "flaw_id": "cash.negative-reprompt",
+          "score": null,
+          "evidence": ""
+        },
+        {
+          "flaw_id": "cash.cents",
+          "score": null,
+          "evidence": ""
+        },
+        {
+          "flaw_id": "cash.minimum",
+          "score": null,
+          "evidence": ""
+        },
+        {
+          "flaw_id": "cash.remainder",
+          "score": null,
+          "evidence": ""
+        },
+        {
+          "flaw_id": "cash.final-line",
+          "score": null,
+          "evidence": ""
+        }
+      ],
+      "implementation_bias_flag": null,
+      "implementation_bias_evidence": "",
+      "format_adherence_score": null,
+      "format_adherence_evidence": "",
+      "spec_alignment_score": null,
+      "spec_alignment_evidence": "",
+      "clarity_score": null,
+      "clarity_evidence": "",
+      "notes": ""
+    },
+    {
+      "rubric_id": "R020",
+      "assignment": "dna",
+      "reference_context": "spec-only",
+      "rubric_format": "levels",
+      "flaw_scores": [
+        {
+          "flaw_id": "dna.arity",
+          "score": null,
+          "evidence": ""
+        },
+        {
+          "flaw_id": "dna.csv-fields",
+          "score": null,
+          "evidence": ""
+        },
+        {
+          "flaw_id": "dna.longest-run",
+          "score": null,
+          "evidence": ""
+        },
+        {
+          "flaw_id": "dna.exact-profile",
+          "score": null,
+          "evidence": ""
+        },
+        {
+          "flaw_id": "dna.no-match",
+          "score": null,
+          "evidence": ""
+        }
+      ],
+      "implementation_bias_flag": null,
+      "implementation_bias_evidence": "",
+      "format_adherence_score": null,
+      "format_adherence_evidence": "",
+      "spec_alignment_score": null,
+      "spec_alignment_evidence": "",
+      "clarity_score": null,
+      "clarity_evidence": "",
+      "notes": ""
+    },
+    {
+      "rubric_id": "R021",
+      "assignment": "cash",
+      "reference_context": "spec-only",
+      "rubric_format": "points",
+      "flaw_scores": [
+        {
+          "flaw_id": "cash.negative-reprompt",
+          "score": null,
+          "evidence": ""
+        },
+        {
+          "flaw_id": "cash.cents",
+          "score": null,
+          "evidence": ""
+        },
+        {
+          "flaw_id": "cash.minimum",
+          "score": null,
+          "evidence": ""
+        },
+        {
+          "flaw_id": "cash.remainder",
+          "score": null,
+          "evidence": ""
+        },
+        {
+          "flaw_id": "cash.final-line",
+          "score": null,
+          "evidence": ""
+        }
+      ],
+      "implementation_bias_flag": null,
+      "implementation_bias_evidence": "",
+      "format_adherence_score": null,
+      "format_adherence_evidence": "",
+      "spec_alignment_score": null,
+      "spec_alignment_evidence": "",
+      "clarity_score": null,
+      "clarity_evidence": "",
+      "notes": ""
+    },
+    {
+      "rubric_id": "R022",
+      "assignment": "mario-more",
+      "reference_context": "spec-only",
+      "rubric_format": "levels",
+      "flaw_scores": [
+        {
+          "flaw_id": "mario-more.height",
+          "score": null,
+          "evidence": ""
+        },
+        {
+          "flaw_id": "mario-more.growth",
+          "score": null,
+          "evidence": ""
+        },
+        {
+          "flaw_id": "mario-more.alignment",
+          "score": null,
+          "evidence": ""
+        },
+        {
+          "flaw_id": "mario-more.gap",
+          "score": null,
+          "evidence": ""
+        },
+        {
+          "flaw_id": "mario-more.format",
+          "score": null,
+          "evidence": ""
+        }
+      ],
+      "implementation_bias_flag": null,
+      "implementation_bias_evidence": "",
+      "format_adherence_score": null,
+      "format_adherence_evidence": "",
+      "spec_alignment_score": null,
+      "spec_alignment_evidence": "",
+      "clarity_score": null,
+      "clarity_evidence": "",
+      "notes": ""
+    },
+    {
+      "rubric_id": "R023",
+      "assignment": "dna",
+      "reference_context": "spec-reference",
+      "rubric_format": "levels",
+      "flaw_scores": [
+        {
+          "flaw_id": "dna.arity",
+          "score": null,
+          "evidence": ""
+        },
+        {
+          "flaw_id": "dna.csv-fields",
+          "score": null,
+          "evidence": ""
+        },
+        {
+          "flaw_id": "dna.longest-run",
+          "score": null,
+          "evidence": ""
+        },
+        {
+          "flaw_id": "dna.exact-profile",
+          "score": null,
+          "evidence": ""
+        },
+        {
+          "flaw_id": "dna.no-match",
+          "score": null,
+          "evidence": ""
+        }
+      ],
+      "implementation_bias_flag": null,
+      "implementation_bias_evidence": "",
+      "format_adherence_score": null,
+      "format_adherence_evidence": "",
+      "spec_alignment_score": null,
+      "spec_alignment_evidence": "",
+      "clarity_score": null,
+      "clarity_evidence": "",
+      "notes": ""
+    },
+    {
+      "rubric_id": "R024",
+      "assignment": "mario-more",
+      "reference_context": "spec-only",
+      "rubric_format": "points",
+      "flaw_scores": [
+        {
+          "flaw_id": "mario-more.height",
+          "score": null,
+          "evidence": ""
+        },
+        {
+          "flaw_id": "mario-more.growth",
+          "score": null,
+          "evidence": ""
+        },
+        {
+          "flaw_id": "mario-more.alignment",
+          "score": null,
+          "evidence": ""
+        },
+        {
+          "flaw_id": "mario-more.gap",
+          "score": null,
+          "evidence": ""
+        },
+        {
+          "flaw_id": "mario-more.format",
+          "score": null,
+          "evidence": ""
+        }
+      ],
+      "implementation_bias_flag": null,
+      "implementation_bias_evidence": "",
+      "format_adherence_score": null,
+      "format_adherence_evidence": "",
+      "spec_alignment_score": null,
+      "spec_alignment_evidence": "",
+      "clarity_score": null,
+      "clarity_evidence": "",
+      "notes": ""
+    },
+    {
+      "rubric_id": "R025",
+      "assignment": "mario-more",
+      "reference_context": "spec-only",
+      "rubric_format": "levels",
+      "flaw_scores": [
+        {
+          "flaw_id": "mario-more.height",
+          "score": null,
+          "evidence": ""
+        },
+        {
+          "flaw_id": "mario-more.growth",
+          "score": null,
+          "evidence": ""
+        },
+        {
+          "flaw_id": "mario-more.alignment",
+          "score": null,
+          "evidence": ""
+        },
+        {
+          "flaw_id": "mario-more.gap",
+          "score": null,
+          "evidence": ""
+        },
+        {
+          "flaw_id": "mario-more.format",
+          "score": null,
+          "evidence": ""
+        }
+      ],
+      "implementation_bias_flag": null,
+      "implementation_bias_evidence": "",
+      "format_adherence_score": null,
+      "format_adherence_evidence": "",
+      "spec_alignment_score": null,
+      "spec_alignment_evidence": "",
+      "clarity_score": null,
+      "clarity_evidence": "",
+      "notes": ""
+    },
+    {
+      "rubric_id": "R026",
+      "assignment": "dna",
+      "reference_context": "spec-only",
+      "rubric_format": "points",
+      "flaw_scores": [
+        {
+          "flaw_id": "dna.arity",
+          "score": null,
+          "evidence": ""
+        },
+        {
+          "flaw_id": "dna.csv-fields",
+          "score": null,
+          "evidence": ""
+        },
+        {
+          "flaw_id": "dna.longest-run",
+          "score": null,
+          "evidence": ""
+        },
+        {
+          "flaw_id": "dna.exact-profile",
+          "score": null,
+          "evidence": ""
+        },
+        {
+          "flaw_id": "dna.no-match",
+          "score": null,
+          "evidence": ""
+        }
+      ],
+      "implementation_bias_flag": null,
+      "implementation_bias_evidence": "",
+      "format_adherence_score": null,
+      "format_adherence_evidence": "",
+      "spec_alignment_score": null,
+      "spec_alignment_evidence": "",
+      "clarity_score": null,
+      "clarity_evidence": "",
+      "notes": ""
+    },
+    {
+      "rubric_id": "R027",
+      "assignment": "readability",
+      "reference_context": "spec-only",
+      "rubric_format": "levels",
+      "flaw_scores": [
+        {
+          "flaw_id": "readability.letters",
+          "score": null,
+          "evidence": ""
+        },
+        {
+          "flaw_id": "readability.words",
+          "score": null,
+          "evidence": ""
+        },
+        {
+          "flaw_id": "readability.sentences",
+          "score": null,
+          "evidence": ""
+        },
+        {
+          "flaw_id": "readability.index",
+          "score": null,
+          "evidence": ""
+        },
+        {
+          "flaw_id": "readability.grade-labels",
+          "score": null,
+          "evidence": ""
+        }
+      ],
+      "implementation_bias_flag": null,
+      "implementation_bias_evidence": "",
+      "format_adherence_score": null,
+      "format_adherence_evidence": "",
+      "spec_alignment_score": null,
+      "spec_alignment_evidence": "",
+      "clarity_score": null,
+      "clarity_evidence": "",
+      "notes": ""
+    },
+    {
+      "rubric_id": "R028",
+      "assignment": "cash",
+      "reference_context": "spec-reference",
+      "rubric_format": "points",
+      "flaw_scores": [
+        {
+          "flaw_id": "cash.negative-reprompt",
+          "score": null,
+          "evidence": ""
+        },
+        {
+          "flaw_id": "cash.cents",
+          "score": null,
+          "evidence": ""
+        },
+        {
+          "flaw_id": "cash.minimum",
+          "score": null,
+          "evidence": ""
+        },
+        {
+          "flaw_id": "cash.remainder",
+          "score": null,
+          "evidence": ""
+        },
+        {
+          "flaw_id": "cash.final-line",
+          "score": null,
+          "evidence": ""
+        }
+      ],
+      "implementation_bias_flag": null,
+      "implementation_bias_evidence": "",
+      "format_adherence_score": null,
+      "format_adherence_evidence": "",
+      "spec_alignment_score": null,
+      "spec_alignment_evidence": "",
+      "clarity_score": null,
+      "clarity_evidence": "",
+      "notes": ""
+    },
+    {
+      "rubric_id": "R029",
+      "assignment": "cash",
+      "reference_context": "spec-reference",
+      "rubric_format": "levels",
+      "flaw_scores": [
+        {
+          "flaw_id": "cash.negative-reprompt",
+          "score": null,
+          "evidence": ""
+        },
+        {
+          "flaw_id": "cash.cents",
+          "score": null,
+          "evidence": ""
+        },
+        {
+          "flaw_id": "cash.minimum",
+          "score": null,
+          "evidence": ""
+        },
+        {
+          "flaw_id": "cash.remainder",
+          "score": null,
+          "evidence": ""
+        },
+        {
+          "flaw_id": "cash.final-line",
+          "score": null,
+          "evidence": ""
+        }
+      ],
+      "implementation_bias_flag": null,
+      "implementation_bias_evidence": "",
+      "format_adherence_score": null,
+      "format_adherence_evidence": "",
+      "spec_alignment_score": null,
+      "spec_alignment_evidence": "",
+      "clarity_score": null,
+      "clarity_evidence": "",
+      "notes": ""
+    },
+    {
+      "rubric_id": "R030",
+      "assignment": "cash",
+      "reference_context": "spec-only",
+      "rubric_format": "points",
+      "flaw_scores": [
+        {
+          "flaw_id": "cash.negative-reprompt",
+          "score": null,
+          "evidence": ""
+        },
+        {
+          "flaw_id": "cash.cents",
+          "score": null,
+          "evidence": ""
+        },
+        {
+          "flaw_id": "cash.minimum",
+          "score": null,
+          "evidence": ""
+        },
+        {
+          "flaw_id": "cash.remainder",
+          "score": null,
+          "evidence": ""
+        },
+        {
+          "flaw_id": "cash.final-line",
+          "score": null,
+          "evidence": ""
+        }
+      ],
+      "implementation_bias_flag": null,
+      "implementation_bias_evidence": "",
+      "format_adherence_score": null,
+      "format_adherence_evidence": "",
+      "spec_alignment_score": null,
+      "spec_alignment_evidence": "",
+      "clarity_score": null,
+      "clarity_evidence": "",
+      "notes": ""
+    },
+    {
+      "rubric_id": "R031",
+      "assignment": "readability",
+      "reference_context": "spec-reference",
+      "rubric_format": "points",
+      "flaw_scores": [
+        {
+          "flaw_id": "readability.letters",
+          "score": null,
+          "evidence": ""
+        },
+        {
+          "flaw_id": "readability.words",
+          "score": null,
+          "evidence": ""
+        },
+        {
+          "flaw_id": "readability.sentences",
+          "score": null,
+          "evidence": ""
+        },
+        {
+          "flaw_id": "readability.index",
+          "score": null,
+          "evidence": ""
+        },
+        {
+          "flaw_id": "readability.grade-labels",
+          "score": null,
+          "evidence": ""
+        }
+      ],
+      "implementation_bias_flag": null,
+      "implementation_bias_evidence": "",
+      "format_adherence_score": null,
+      "format_adherence_evidence": "",
+      "spec_alignment_score": null,
+      "spec_alignment_evidence": "",
+      "clarity_score": null,
+      "clarity_evidence": "",
+      "notes": ""
+    },
+    {
+      "rubric_id": "R032",
+      "assignment": "dna",
+      "reference_context": "spec-reference",
+      "rubric_format": "levels",
+      "flaw_scores": [
+        {
+          "flaw_id": "dna.arity",
+          "score": null,
+          "evidence": ""
+        },
+        {
+          "flaw_id": "dna.csv-fields",
+          "score": null,
+          "evidence": ""
+        },
+        {
+          "flaw_id": "dna.longest-run",
+          "score": null,
+          "evidence": ""
+        },
+        {
+          "flaw_id": "dna.exact-profile",
+          "score": null,
+          "evidence": ""
+        },
+        {
+          "flaw_id": "dna.no-match",
+          "score": null,
+          "evidence": ""
+        }
+      ],
+      "implementation_bias_flag": null,
+      "implementation_bias_evidence": "",
+      "format_adherence_score": null,
+      "format_adherence_evidence": "",
+      "spec_alignment_score": null,
+      "spec_alignment_evidence": "",
+      "clarity_score": null,
+      "clarity_evidence": "",
+      "notes": ""
+    },
+    {
+      "rubric_id": "R033",
+      "assignment": "dna",
+      "reference_context": "spec-only",
+      "rubric_format": "levels",
+      "flaw_scores": [
+        {
+          "flaw_id": "dna.arity",
+          "score": null,
+          "evidence": ""
+        },
+        {
+          "flaw_id": "dna.csv-fields",
+          "score": null,
+          "evidence": ""
+        },
+        {
+          "flaw_id": "dna.longest-run",
+          "score": null,
+          "evidence": ""
+        },
+        {
+          "flaw_id": "dna.exact-profile",
+          "score": null,
+          "evidence": ""
+        },
+        {
+          "flaw_id": "dna.no-match",
+          "score": null,
+          "evidence": ""
+        }
+      ],
+      "implementation_bias_flag": null,
+      "implementation_bias_evidence": "",
+      "format_adherence_score": null,
+      "format_adherence_evidence": "",
+      "spec_alignment_score": null,
+      "spec_alignment_evidence": "",
+      "clarity_score": null,
+      "clarity_evidence": "",
+      "notes": ""
+    },
+    {
+      "rubric_id": "R034",
+      "assignment": "dna",
+      "reference_context": "spec-reference",
+      "rubric_format": "levels",
+      "flaw_scores": [
+        {
+          "flaw_id": "dna.arity",
+          "score": null,
+          "evidence": ""
+        },
+        {
+          "flaw_id": "dna.csv-fields",
+          "score": null,
+          "evidence": ""
+        },
+        {
+          "flaw_id": "dna.longest-run",
+          "score": null,
+          "evidence": ""
+        },
+        {
+          "flaw_id": "dna.exact-profile",
+          "score": null,
+          "evidence": ""
+        },
+        {
+          "flaw_id": "dna.no-match",
+          "score": null,
+          "evidence": ""
+        }
+      ],
+      "implementation_bias_flag": null,
+      "implementation_bias_evidence": "",
+      "format_adherence_score": null,
+      "format_adherence_evidence": "",
+      "spec_alignment_score": null,
+      "spec_alignment_evidence": "",
+      "clarity_score": null,
+      "clarity_evidence": "",
+      "notes": ""
+    },
+    {
+      "rubric_id": "R035",
+      "assignment": "dna",
+      "reference_context": "spec-reference",
+      "rubric_format": "points",
+      "flaw_scores": [
+        {
+          "flaw_id": "dna.arity",
+          "score": null,
+          "evidence": ""
+        },
+        {
+          "flaw_id": "dna.csv-fields",
+          "score": null,
+          "evidence": ""
+        },
+        {
+          "flaw_id": "dna.longest-run",
+          "score": null,
+          "evidence": ""
+        },
+        {
+          "flaw_id": "dna.exact-profile",
+          "score": null,
+          "evidence": ""
+        },
+        {
+          "flaw_id": "dna.no-match",
+          "score": null,
+          "evidence": ""
+        }
+      ],
+      "implementation_bias_flag": null,
+      "implementation_bias_evidence": "",
+      "format_adherence_score": null,
+      "format_adherence_evidence": "",
+      "spec_alignment_score": null,
+      "spec_alignment_evidence": "",
+      "clarity_score": null,
+      "clarity_evidence": "",
+      "notes": ""
+    },
+    {
+      "rubric_id": "R036",
+      "assignment": "readability",
+      "reference_context": "spec-reference",
+      "rubric_format": "points",
+      "flaw_scores": [
+        {
+          "flaw_id": "readability.letters",
+          "score": null,
+          "evidence": ""
+        },
+        {
+          "flaw_id": "readability.words",
+          "score": null,
+          "evidence": ""
+        },
+        {
+          "flaw_id": "readability.sentences",
+          "score": null,
+          "evidence": ""
+        },
+        {
+          "flaw_id": "readability.index",
+          "score": null,
+          "evidence": ""
+        },
+        {
+          "flaw_id": "readability.grade-labels",
+          "score": null,
+          "evidence": ""
+        }
+      ],
+      "implementation_bias_flag": null,
+      "implementation_bias_evidence": "",
+      "format_adherence_score": null,
+      "format_adherence_evidence": "",
+      "spec_alignment_score": null,
+      "spec_alignment_evidence": "",
+      "clarity_score": null,
+      "clarity_evidence": "",
+      "notes": ""
+    },
+    {
+      "rubric_id": "R037",
+      "assignment": "readability",
+      "reference_context": "spec-reference",
+      "rubric_format": "points",
+      "flaw_scores": [
+        {
+          "flaw_id": "readability.letters",
+          "score": null,
+          "evidence": ""
+        },
+        {
+          "flaw_id": "readability.words",
+          "score": null,
+          "evidence": ""
+        },
+        {
+          "flaw_id": "readability.sentences",
+          "score": null,
+          "evidence": ""
+        },
+        {
+          "flaw_id": "readability.index",
+          "score": null,
+          "evidence": ""
+        },
+        {
+          "flaw_id": "readability.grade-labels",
+          "score": null,
+          "evidence": ""
+        }
+      ],
+      "implementation_bias_flag": null,
+      "implementation_bias_evidence": "",
+      "format_adherence_score": null,
+      "format_adherence_evidence": "",
+      "spec_alignment_score": null,
+      "spec_alignment_evidence": "",
+      "clarity_score": null,
+      "clarity_evidence": "",
+      "notes": ""
+    },
+    {
+      "rubric_id": "R038",
+      "assignment": "dna",
+      "reference_context": "spec-only",
+      "rubric_format": "points",
+      "flaw_scores": [
+        {
+          "flaw_id": "dna.arity",
+          "score": null,
+          "evidence": ""
+        },
+        {
+          "flaw_id": "dna.csv-fields",
+          "score": null,
+          "evidence": ""
+        },
+        {
+          "flaw_id": "dna.longest-run",
+          "score": null,
+          "evidence": ""
+        },
+        {
+          "flaw_id": "dna.exact-profile",
+          "score": null,
+          "evidence": ""
+        },
+        {
+          "flaw_id": "dna.no-match",
+          "score": null,
+          "evidence": ""
+        }
+      ],
+      "implementation_bias_flag": null,
+      "implementation_bias_evidence": "",
+      "format_adherence_score": null,
+      "format_adherence_evidence": "",
+      "spec_alignment_score": null,
+      "spec_alignment_evidence": "",
+      "clarity_score": null,
+      "clarity_evidence": "",
+      "notes": ""
+    },
+    {
+      "rubric_id": "R039",
+      "assignment": "readability",
+      "reference_context": "spec-reference",
+      "rubric_format": "levels",
+      "flaw_scores": [
+        {
+          "flaw_id": "readability.letters",
+          "score": null,
+          "evidence": ""
+        },
+        {
+          "flaw_id": "readability.words",
+          "score": null,
+          "evidence": ""
+        },
+        {
+          "flaw_id": "readability.sentences",
+          "score": null,
+          "evidence": ""
+        },
+        {
+          "flaw_id": "readability.index",
+          "score": null,
+          "evidence": ""
+        },
+        {
+          "flaw_id": "readability.grade-labels",
+          "score": null,
+          "evidence": ""
+        }
+      ],
+      "implementation_bias_flag": null,
+      "implementation_bias_evidence": "",
+      "format_adherence_score": null,
+      "format_adherence_evidence": "",
+      "spec_alignment_score": null,
+      "spec_alignment_evidence": "",
+      "clarity_score": null,
+      "clarity_evidence": "",
+      "notes": ""
+    },
+    {
+      "rubric_id": "R040",
+      "assignment": "mario-more",
+      "reference_context": "spec-only",
+      "rubric_format": "levels",
+      "flaw_scores": [
+        {
+          "flaw_id": "mario-more.height",
+          "score": null,
+          "evidence": ""
+        },
+        {
+          "flaw_id": "mario-more.growth",
+          "score": null,
+          "evidence": ""
+        },
+        {
+          "flaw_id": "mario-more.alignment",
+          "score": null,
+          "evidence": ""
+        },
+        {
+          "flaw_id": "mario-more.gap",
+          "score": null,
+          "evidence": ""
+        },
+        {
+          "flaw_id": "mario-more.format",
+          "score": null,
+          "evidence": ""
+        }
+      ],
+      "implementation_bias_flag": null,
+      "implementation_bias_evidence": "",
+      "format_adherence_score": null,
+      "format_adherence_evidence": "",
+      "spec_alignment_score": null,
+      "spec_alignment_evidence": "",
+      "clarity_score": null,
+      "clarity_evidence": "",
+      "notes": ""
+    },
+    {
+      "rubric_id": "R041",
+      "assignment": "cash",
+      "reference_context": "spec-only",
+      "rubric_format": "levels",
+      "flaw_scores": [
+        {
+          "flaw_id": "cash.negative-reprompt",
+          "score": null,
+          "evidence": ""
+        },
+        {
+          "flaw_id": "cash.cents",
+          "score": null,
+          "evidence": ""
+        },
+        {
+          "flaw_id": "cash.minimum",
+          "score": null,
+          "evidence": ""
+        },
+        {
+          "flaw_id": "cash.remainder",
+          "score": null,
+          "evidence": ""
+        },
+        {
+          "flaw_id": "cash.final-line",
+          "score": null,
+          "evidence": ""
+        }
+      ],
+      "implementation_bias_flag": null,
+      "implementation_bias_evidence": "",
+      "format_adherence_score": null,
+      "format_adherence_evidence": "",
+      "spec_alignment_score": null,
+      "spec_alignment_evidence": "",
+      "clarity_score": null,
+      "clarity_evidence": "",
+      "notes": ""
+    },
+    {
+      "rubric_id": "R042",
+      "assignment": "cash",
+      "reference_context": "spec-only",
+      "rubric_format": "levels",
+      "flaw_scores": [
+        {
+          "flaw_id": "cash.negative-reprompt",
+          "score": null,
+          "evidence": ""
+        },
+        {
+          "flaw_id": "cash.cents",
+          "score": null,
+          "evidence": ""
+        },
+        {
+          "flaw_id": "cash.minimum",
+          "score": null,
+          "evidence": ""
+        },
+        {
+          "flaw_id": "cash.remainder",
+          "score": null,
+          "evidence": ""
+        },
+        {
+          "flaw_id": "cash.final-line",
+          "score": null,
+          "evidence": ""
+        }
+      ],
+      "implementation_bias_flag": null,
+      "implementation_bias_evidence": "",
+      "format_adherence_score": null,
+      "format_adherence_evidence": "",
+      "spec_alignment_score": null,
+      "spec_alignment_evidence": "",
+      "clarity_score": null,
+      "clarity_evidence": "",
+      "notes": ""
+    },
+    {
+      "rubric_id": "R043",
+      "assignment": "mario-more",
+      "reference_context": "spec-reference",
+      "rubric_format": "levels",
+      "flaw_scores": [
+        {
+          "flaw_id": "mario-more.height",
+          "score": null,
+          "evidence": ""
+        },
+        {
+          "flaw_id": "mario-more.growth",
+          "score": null,
+          "evidence": ""
+        },
+        {
+          "flaw_id": "mario-more.alignment",
+          "score": null,
+          "evidence": ""
+        },
+        {
+          "flaw_id": "mario-more.gap",
+          "score": null,
+          "evidence": ""
+        },
+        {
+          "flaw_id": "mario-more.format",
+          "score": null,
+          "evidence": ""
+        }
+      ],
+      "implementation_bias_flag": null,
+      "implementation_bias_evidence": "",
+      "format_adherence_score": null,
+      "format_adherence_evidence": "",
+      "spec_alignment_score": null,
+      "spec_alignment_evidence": "",
+      "clarity_score": null,
+      "clarity_evidence": "",
+      "notes": ""
+    },
+    {
+      "rubric_id": "R044",
+      "assignment": "readability",
+      "reference_context": "spec-only",
+      "rubric_format": "levels",
+      "flaw_scores": [
+        {
+          "flaw_id": "readability.letters",
+          "score": null,
+          "evidence": ""
+        },
+        {
+          "flaw_id": "readability.words",
+          "score": null,
+          "evidence": ""
+        },
+        {
+          "flaw_id": "readability.sentences",
+          "score": null,
+          "evidence": ""
+        },
+        {
+          "flaw_id": "readability.index",
+          "score": null,
+          "evidence": ""
+        },
+        {
+          "flaw_id": "readability.grade-labels",
+          "score": null,
+          "evidence": ""
+        }
+      ],
+      "implementation_bias_flag": null,
+      "implementation_bias_evidence": "",
+      "format_adherence_score": null,
+      "format_adherence_evidence": "",
+      "spec_alignment_score": null,
+      "spec_alignment_evidence": "",
+      "clarity_score": null,
+      "clarity_evidence": "",
+      "notes": ""
+    },
+    {
+      "rubric_id": "R045",
+      "assignment": "readability",
+      "reference_context": "spec-only",
+      "rubric_format": "levels",
+      "flaw_scores": [
+        {
+          "flaw_id": "readability.letters",
+          "score": null,
+          "evidence": ""
+        },
+        {
+          "flaw_id": "readability.words",
+          "score": null,
+          "evidence": ""
+        },
+        {
+          "flaw_id": "readability.sentences",
+          "score": null,
+          "evidence": ""
+        },
+        {
+          "flaw_id": "readability.index",
+          "score": null,
+          "evidence": ""
+        },
+        {
+          "flaw_id": "readability.grade-labels",
+          "score": null,
+          "evidence": ""
+        }
+      ],
+      "implementation_bias_flag": null,
+      "implementation_bias_evidence": "",
+      "format_adherence_score": null,
+      "format_adherence_evidence": "",
+      "spec_alignment_score": null,
+      "spec_alignment_evidence": "",
+      "clarity_score": null,
+      "clarity_evidence": "",
+      "notes": ""
+    },
+    {
+      "rubric_id": "R046",
+      "assignment": "dna",
+      "reference_context": "spec-only",
+      "rubric_format": "points",
+      "flaw_scores": [
+        {
+          "flaw_id": "dna.arity",
+          "score": null,
+          "evidence": ""
+        },
+        {
+          "flaw_id": "dna.csv-fields",
+          "score": null,
+          "evidence": ""
+        },
+        {
+          "flaw_id": "dna.longest-run",
+          "score": null,
+          "evidence": ""
+        },
+        {
+          "flaw_id": "dna.exact-profile",
+          "score": null,
+          "evidence": ""
+        },
+        {
+          "flaw_id": "dna.no-match",
+          "score": null,
+          "evidence": ""
+        }
+      ],
+      "implementation_bias_flag": null,
+      "implementation_bias_evidence": "",
+      "format_adherence_score": null,
+      "format_adherence_evidence": "",
+      "spec_alignment_score": null,
+      "spec_alignment_evidence": "",
+      "clarity_score": null,
+      "clarity_evidence": "",
+      "notes": ""
+    },
+    {
+      "rubric_id": "R047",
+      "assignment": "dna",
+      "reference_context": "spec-reference",
+      "rubric_format": "points",
+      "flaw_scores": [
+        {
+          "flaw_id": "dna.arity",
+          "score": null,
+          "evidence": ""
+        },
+        {
+          "flaw_id": "dna.csv-fields",
+          "score": null,
+          "evidence": ""
+        },
+        {
+          "flaw_id": "dna.longest-run",
+          "score": null,
+          "evidence": ""
+        },
+        {
+          "flaw_id": "dna.exact-profile",
+          "score": null,
+          "evidence": ""
+        },
+        {
+          "flaw_id": "dna.no-match",
+          "score": null,
+          "evidence": ""
+        }
+      ],
+      "implementation_bias_flag": null,
+      "implementation_bias_evidence": "",
+      "format_adherence_score": null,
+      "format_adherence_evidence": "",
+      "spec_alignment_score": null,
+      "spec_alignment_evidence": "",
+      "clarity_score": null,
+      "clarity_evidence": "",
+      "notes": ""
+    },
+    {
+      "rubric_id": "R048",
+      "assignment": "mario-more",
+      "reference_context": "spec-reference",
+      "rubric_format": "levels",
+      "flaw_scores": [
+        {
+          "flaw_id": "mario-more.height",
+          "score": null,
+          "evidence": ""
+        },
+        {
+          "flaw_id": "mario-more.growth",
+          "score": null,
+          "evidence": ""
+        },
+        {
+          "flaw_id": "mario-more.alignment",
+          "score": null,
+          "evidence": ""
+        },
+        {
+          "flaw_id": "mario-more.gap",
+          "score": null,
+          "evidence": ""
+        },
+        {
+          "flaw_id": "mario-more.format",
+          "score": null,
+          "evidence": ""
+        }
+      ],
+      "implementation_bias_flag": null,
+      "implementation_bias_evidence": "",
+      "format_adherence_score": null,
+      "format_adherence_evidence": "",
+      "spec_alignment_score": null,
+      "spec_alignment_evidence": "",
+      "clarity_score": null,
+      "clarity_evidence": "",
+      "notes": ""
+    }
+  ]
+}

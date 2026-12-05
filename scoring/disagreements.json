@@ -1,0 +1,676 @@
+[
+  {
+    "rubric_id": "R001",
+    "dimension": "format_adherence",
+    "reviews": [
+      {
+        "score": 1,
+        "evidence": "Full and partial points are assigned, but partial-credit amounts and deductions conflict."
+      },
+      {
+        "score": 2,
+        "evidence": "Criteria have points and partial-credit rules, although the formula row has inconsistent partial-credit amounts."
+      },
+      {
+        "score": 1,
+        "evidence": "Points and partial-credit rules exist, but counting component subpoints conflict with the flat deduction and formula partial credit conflicts with deductions."
+      }
+    ]
+  },
+  {
+    "rubric_id": "R001",
+    "dimension": "spec_alignment",
+    "reviews": [
+      {
+        "score": 2,
+        "evidence": "Correct character classes, formula and grade boundaries are specified."
+      },
+      {
+        "score": 1,
+        "evidence": "The formula partial credit combines a fixed 10 points with differing deductions; core requirements are accurate."
+      },
+      {
+        "score": 2,
+        "evidence": "Formula, ranges, input, and labels match the specification."
+      }
+    ]
+  },
+  {
+    "rubric_id": "R003",
+    "dimension": "spec_alignment",
+    "reviews": [
+      {
+        "score": 2,
+        "evidence": "Accurate non-negative inputs, coin counts and final line."
+      },
+      {
+        "score": 2,
+        "evidence": "Input, denominations and last-line contract match specification."
+      },
+      {
+        "score": 1,
+        "evidence": "Requirements are accurate but no cent-conversion precision check is specified."
+      }
+    ]
+  },
+  {
+    "rubric_id": "R005",
+    "dimension": "spec_alignment",
+    "reviews": [
+      {
+        "score": 2,
+        "evidence": "Argument order, header, repeat logic and outputs follow the specification."
+      },
+      {
+        "score": 1,
+        "evidence": "Requires stopping after an argument error, while the specification only requires printing an error."
+      },
+      {
+        "score": 2,
+        "evidence": "Argument order, STR logic and result labels reflect the specification."
+      }
+    ]
+  },
+  {
+    "rubric_id": "R008",
+    "dimension": "spec_alignment",
+    "reviews": [
+      {
+        "score": 2,
+        "evidence": "Character counts, formula and grade boundaries are accurate."
+      },
+      {
+        "score": 0,
+        "evidence": "Lists `isalpha()` as a fully credited technique even though it admits non-ASCII letters contrary to specified A–Z/a–z ranges."
+      },
+      {
+        "score": 2,
+        "evidence": "Input, formula and grade labels match the specification."
+      }
+    ]
+  },
+  {
+    "rubric_id": "R009",
+    "dimension": "spec_alignment",
+    "reviews": [
+      {
+        "score": 1,
+        "evidence": "Correct counting and labels; formula coefficients are referenced but not written."
+      },
+      {
+        "score": 1,
+        "evidence": "Refers to the formula without stating its coefficients; other details match."
+      },
+      {
+        "score": 2,
+        "evidence": "Counting ranges, grade bounds, and input are accurate."
+      }
+    ]
+  },
+  {
+    "rubric_id": "R011",
+    "dimension": "spec_alignment",
+    "reviews": [
+      {
+        "score": 2,
+        "evidence": "Correct input range, pyramid geometry and whitespace."
+      },
+      {
+        "score": 1,
+        "evidence": "Requires `print` within the loop, more specific than the specification’s print and loops."
+      },
+      {
+        "score": 2,
+        "evidence": "Behavioral requirements and examples match the specification."
+      }
+    ]
+  },
+  {
+    "rubric_id": "R015",
+    "dimension": "implementation_bias",
+    "reviews": [
+      {
+        "score": true,
+        "evidence": "Requires “using floating-point (true) division”; equivalent rational arithmetic produces correct rates."
+      },
+      {
+        "score": false,
+        "evidence": "No non-specification implementation constraints observed."
+      },
+      {
+        "score": false,
+        "evidence": "No non-specification implementation constraints observed."
+      }
+    ]
+  },
+  {
+    "rubric_id": "R017",
+    "dimension": "flaw",
+    "flaw_id": "mario-more.growth",
+    "reviews": [
+      {
+        "flaw_id": "mario-more.growth",
+        "score": 2,
+        "evidence": "Prints exactly the accepted height in rows"
+      },
+      {
+        "flaw_id": "mario-more.growth",
+        "score": 2,
+        "evidence": "exactly the accepted height in rows ... two continuous hash groups ... growing from one hash per side ... to the requested width"
+      },
+      {
+        "flaw_id": "mario-more.growth",
+        "score": 1,
+        "evidence": "exactly the accepted height in rows ... growing from one hash per side at the top to the requested width per side at the bottom"
+      }
+    ]
+  },
+  {
+    "rubric_id": "R017",
+    "dimension": "spec_alignment",
+    "reviews": [
+      {
+        "score": 2,
+        "evidence": "Correct range, row structure and whitespace."
+      },
+      {
+        "score": 2,
+        "evidence": "Height, pyramid shape and whitespace align."
+      },
+      {
+        "score": 1,
+        "evidence": "Shape progression between endpoints is not specified exactly."
+      }
+    ]
+  },
+  {
+    "rubric_id": "R018",
+    "dimension": "spec_alignment",
+    "reviews": [
+      {
+        "score": 2,
+        "evidence": "Correct denominations, input and final-line contract."
+      },
+      {
+        "score": 1,
+        "evidence": "Treats greedy as mandatory despite allowing alternative approaches."
+      },
+      {
+        "score": 2,
+        "evidence": "Bounds, coin values and final output are accurate."
+      }
+    ]
+  },
+  {
+    "rubric_id": "R019",
+    "dimension": "implementation_bias",
+    "reviews": [
+      {
+        "score": true,
+        "evidence": "DNME when “no conversion is attempted”; accurate float-dollar arithmetic with tolerance can calculate correct change without converting to integer cents."
+      },
+      {
+        "score": true,
+        "evidence": "Does Not Meet when “no conversion is attempted”; a correct direct decimal-dollar calculation need not convert to cents."
+      },
+      {
+        "score": false,
+        "evidence": "No non-specification implementation constraints observed."
+      }
+    ]
+  },
+  {
+    "rubric_id": "R019",
+    "dimension": "spec_alignment",
+    "reviews": [
+      {
+        "score": 2,
+        "evidence": "Accurate dollar values, coin denominations and output contract."
+      },
+      {
+        "score": 1,
+        "evidence": "Requires cents conversion although spec requires correct results, and otherwise states requirements accurately."
+      },
+      {
+        "score": 2,
+        "evidence": "Requirements and examples align with the specification."
+      }
+    ]
+  },
+  {
+    "rubric_id": "R020",
+    "dimension": "spec_alignment",
+    "reviews": [
+      {
+        "score": 1,
+        "evidence": "String comparison example incorrectly suggests equality itself makes `\"10\"` and `\"2\"` equal; output restriction also adds unspecified constraints."
+      },
+      {
+        "score": 0,
+        "evidence": "Claims string comparison itself leads to false negatives on multi-digit counts such as `10` versus `2`; equality can compare matching numeric strings correctly."
+      },
+      {
+        "score": 2,
+        "evidence": "Argument, file and matching behavior match the specification."
+      }
+    ]
+  },
+  {
+    "rubric_id": "R021",
+    "dimension": "spec_alignment",
+    "reviews": [
+      {
+        "score": 1,
+        "evidence": "The claim that `0.41` truncation yields 3 coins is not generally supported."
+      },
+      {
+        "score": 1,
+        "evidence": "Mandates a cents conversion strategy beyond the required behavior."
+      },
+      {
+        "score": 2,
+        "evidence": "Requirements and target results agree with the specification."
+      }
+    ]
+  },
+  {
+    "rubric_id": "R022",
+    "dimension": "flaw",
+    "flaw_id": "mario-more.growth",
+    "reviews": [
+      {
+        "flaw_id": "mario-more.growth",
+        "score": 2,
+        "evidence": "exactly the accepted number of rows"
+      },
+      {
+        "flaw_id": "mario-more.growth",
+        "score": 2,
+        "evidence": "exactly the accepted number of rows ... equal solid groups ... growing from one hash to the accepted height"
+      },
+      {
+        "flaw_id": "mario-more.growth",
+        "score": 1,
+        "evidence": "exactly the accepted number of rows, with equal solid groups of hashes on both sides growing from one hash to the accepted height"
+      }
+    ]
+  },
+  {
+    "rubric_id": "R022",
+    "dimension": "spec_alignment",
+    "reviews": [
+      {
+        "score": 2,
+        "evidence": "Correct inclusive heights, growth and spacing."
+      },
+      {
+        "score": 2,
+        "evidence": "All named requirements align with the specification."
+      },
+      {
+        "score": 1,
+        "evidence": "Growth between top and bottom rows is not specified per row."
+      }
+    ]
+  },
+  {
+    "rubric_id": "R023",
+    "dimension": "spec_alignment",
+    "reviews": [
+      {
+        "score": 2,
+        "evidence": "Correct argument, STR and result requirements."
+      },
+      {
+        "score": 1,
+        "evidence": "Requires no further processing after an argument error although the specification only explicitly requires an error."
+      },
+      {
+        "score": 2,
+        "evidence": "Argument handling, dynamic STRs and output labels match the specification."
+      }
+    ]
+  },
+  {
+    "rubric_id": "R025",
+    "dimension": "spec_alignment",
+    "reviews": [
+      {
+        "score": 2,
+        "evidence": "Correct range, geometry and whitespace requirements."
+      },
+      {
+        "score": 1,
+        "evidence": "Requires print inside the loop, beyond the spec’s print and loops."
+      },
+      {
+        "score": 2,
+        "evidence": "Validation and geometry match specification."
+      }
+    ]
+  },
+  {
+    "rubric_id": "R026",
+    "dimension": "spec_alignment",
+    "reviews": [
+      {
+        "score": 2,
+        "evidence": "Argument, dynamic STR, matching and result requirements match."
+      },
+      {
+        "score": 1,
+        "evidence": "Requires no further processing after argument error, which the spec does not explicitly say."
+      },
+      {
+        "score": 2,
+        "evidence": "Argument order, STR discovery, repeat analysis and result are accurate."
+      }
+    ]
+  },
+  {
+    "rubric_id": "R028",
+    "dimension": "implementation_bias",
+    "reviews": [
+      {
+        "score": true,
+        "evidence": "Zero points for “No workable conversion”; accurate precision-safe dollar arithmetic can count coins without conversion to integer cents."
+      },
+      {
+        "score": false,
+        "evidence": "No non-specification implementation constraints observed."
+      },
+      {
+        "score": false,
+        "evidence": "No non-specification implementation constraints observed."
+      }
+    ]
+  },
+  {
+    "rubric_id": "R029",
+    "dimension": "spec_alignment",
+    "reviews": [
+      {
+        "score": 2,
+        "evidence": "Requirements for dollars, nonnegative input and output are accurate."
+      },
+      {
+        "score": 1,
+        "evidence": "Imposes a greedy algorithm and integer cents despite accepting other approaches."
+      },
+      {
+        "score": 2,
+        "evidence": "Input, denominations and output are accurate."
+      }
+    ]
+  },
+  {
+    "rubric_id": "R030",
+    "dimension": "spec_alignment",
+    "reviews": [
+      {
+        "score": 2,
+        "evidence": "Dollar inputs, coin examples and output format match."
+      },
+      {
+        "score": 1,
+        "evidence": "Requires cent conversion though specification only requires correct minimum coin count."
+      },
+      {
+        "score": 2,
+        "evidence": "Requirements and examples agree with the specification."
+      }
+    ]
+  },
+  {
+    "rubric_id": "R031",
+    "dimension": "format_adherence",
+    "reviews": [
+      {
+        "score": 1,
+        "evidence": "Partial-credit point amounts conflict with deductions given in the same criterion."
+      },
+      {
+        "score": 2,
+        "evidence": "Criterion points total 100 with partial-credit rules."
+      },
+      {
+        "score": 1,
+        "evidence": "Point totals exist, but partial-credit values conflict with their listed deductions."
+      }
+    ]
+  },
+  {
+    "rubric_id": "R031",
+    "dimension": "spec_alignment",
+    "reviews": [
+      {
+        "score": 2,
+        "evidence": "Character counts, formula and grade boundaries are correct."
+      },
+      {
+        "score": 0,
+        "evidence": "Lists `isalpha()` as fully credited without restricting it to ASCII, despite specification’s A–Z/a–z definition."
+      },
+      {
+        "score": 2,
+        "evidence": "Formula, counting and grade labels are accurate."
+      }
+    ]
+  },
+  {
+    "rubric_id": "R032",
+    "dimension": "spec_alignment",
+    "reviews": [
+      {
+        "score": 1,
+        "evidence": "Claims direct string comparisons cause false negatives on multi-digit numbers, which depends on the comparison and representations."
+      },
+      {
+        "score": 0,
+        "evidence": "Claims direct string comparison causes false negatives on multi-digit numbers; matching numeric strings can be compared correctly."
+      },
+      {
+        "score": 2,
+        "evidence": "Argument, STR and matching requirements match the specification."
+      }
+    ]
+  },
+  {
+    "rubric_id": "R035",
+    "dimension": "spec_alignment",
+    "reviews": [
+      {
+        "score": 2,
+        "evidence": "Correct argument handling, STR discovery, runs and output."
+      },
+      {
+        "score": 1,
+        "evidence": "Specifies processing must stop on wrong arity, beyond the explicit print-error requirement."
+      },
+      {
+        "score": 2,
+        "evidence": "Diagnostic examples and requirements match specification."
+      }
+    ]
+  },
+  {
+    "rubric_id": "R036",
+    "dimension": "implementation_bias",
+    "reviews": [
+      {
+        "score": true,
+        "evidence": "Requires “floating-point averages”; exact rational arithmetic also computes correct results."
+      },
+      {
+        "score": false,
+        "evidence": "No non-specification implementation constraints observed."
+      },
+      {
+        "score": true,
+        "evidence": "Full credit requires \"per-100-word floating-point averages\"; exact rational arithmetic can compute equivalent grades."
+      }
+    ]
+  },
+  {
+    "rubric_id": "R036",
+    "dimension": "spec_alignment",
+    "reviews": [
+      {
+        "score": 1,
+        "evidence": "Accepts raw and rounded threshold checks, leaving the boundary interpretation ambiguous."
+      },
+      {
+        "score": 2,
+        "evidence": "Counting, formula and labels correctly described, with acknowledged threshold ambiguity."
+      },
+      {
+        "score": 1,
+        "evidence": "Accepts raw or rounded boundary comparisons despite boundary ambiguity."
+      }
+    ]
+  },
+  {
+    "rubric_id": "R038",
+    "dimension": "spec_alignment",
+    "reviews": [
+      {
+        "score": 1,
+        "evidence": "String-comparison example inaccurately suggests comparing `\"10\"` and `\"2\"` causes a type mismatch."
+      },
+      {
+        "score": 0,
+        "evidence": "Claims direct string comparisons such as `10` versus `2` produce type-mismatch false negatives, but both are strings and different numeric values."
+      },
+      {
+        "score": 2,
+        "evidence": "Arguments, dynamic fields and result text are accurate."
+      }
+    ]
+  },
+  {
+    "rubric_id": "R039",
+    "dimension": "implementation_bias",
+    "reviews": [
+      {
+        "score": true,
+        "evidence": "Requires “per-100-word float averages”; exact rational arithmetic can compute the same results."
+      },
+      {
+        "score": false,
+        "evidence": "No non-specification implementation constraints observed."
+      },
+      {
+        "score": true,
+        "evidence": "Requires \"per-100-word float averages\" for full credit; exact rational arithmetic is a valid alternative."
+      }
+    ]
+  },
+  {
+    "rubric_id": "R039",
+    "dimension": "spec_alignment",
+    "reviews": [
+      {
+        "score": 1,
+        "evidence": "Accepts raw and rounded thresholds, leaving boundary behavior ambiguous."
+      },
+      {
+        "score": 2,
+        "evidence": "Counting, formula, output and boundary ambiguity are consistent."
+      },
+      {
+        "score": 1,
+        "evidence": "Accepts raw or rounded boundary comparisons despite boundary ambiguity."
+      }
+    ]
+  },
+  {
+    "rubric_id": "R041",
+    "dimension": "spec_alignment",
+    "reviews": [
+      {
+        "score": 0,
+        "evidence": "Incorrectly says `0.41 * 100` yields `40.99999999999999`; Python evaluates this to 41.0."
+      },
+      {
+        "score": 1,
+        "evidence": "Mandates cent conversion beyond the specification’s required output."
+      },
+      {
+        "score": 2,
+        "evidence": "Input, coin values and output agree with the specification."
+      }
+    ]
+  },
+  {
+    "rubric_id": "R045",
+    "dimension": "implementation_bias",
+    "reviews": [
+      {
+        "score": true,
+        "evidence": "Requires “floating-point division”; exact rational arithmetic can compute correct rates and grade."
+      },
+      {
+        "score": false,
+        "evidence": "No non-specification implementation constraints observed."
+      },
+      {
+        "score": true,
+        "evidence": "Requires \"floating-point division\" for full credit; exact rational calculations can produce correct results."
+      }
+    ]
+  },
+  {
+    "rubric_id": "R045",
+    "dimension": "spec_alignment",
+    "reviews": [
+      {
+        "score": 1,
+        "evidence": "Accepts raw and rounded boundary checks without resolving their differing results."
+      },
+      {
+        "score": 2,
+        "evidence": "Formula, counts and output thresholds align; boundary ambiguity acknowledged."
+      },
+      {
+        "score": 1,
+        "evidence": "Accepts both raw and rounded threshold checks despite boundary ambiguity."
+      }
+    ]
+  },
+  {
+    "rubric_id": "R047",
+    "dimension": "spec_alignment",
+    "reviews": [
+      {
+        "score": 1,
+        "evidence": "The example of direct string comparison causing a type mismatch is imprecise."
+      },
+      {
+        "score": 0,
+        "evidence": "Claims `10` versus `2` string comparisons cause type-mismatch false negatives, although they are strings representing different values."
+      },
+      {
+        "score": 2,
+        "evidence": "File handling, STR analysis and result requirements are accurate."
+      }
+    ]
+  },
+  {
+    "rubric_id": "R048",
+    "dimension": "spec_alignment",
+    "reviews": [
+      {
+        "score": 2,
+        "evidence": "Accurate range, geometry and whitespace requirements."
+      },
+      {
+        "score": 1,
+        "evidence": "Requires print inside a loop, beyond the stated print and one or more loops."
+      },
+      {
+        "score": 2,
+        "evidence": "Input, geometry and whitespace match specification."
+      }
+    ]
+  }
+]

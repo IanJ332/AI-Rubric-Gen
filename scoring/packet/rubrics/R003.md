@@ -1,0 +1,10 @@
+# Cash · 100 points
+
+Use the stated score bands independently. When checking the number of coins, read the reported count even if its format loses points separately. Use valid dollar inputs with whole cents to test the calculation.
+
+| Criterion | Full credit | Partial credit | Zero credit | Feedback |
+|---|---|---|---|---|
+| Python file and amount prompt (15) | **15** · Python program at `sentimental-cash/cash.py` prompts for the amount with CS50's `get_float`. | **8** · Python program prompts, but the path is incorrect or it uses a different input function. | **0** · No Python program reads a user-supplied amount. | Check the submission path and the required CS50 input function. |
+| Input validation (20) | **20** · Accepts zero and positive values and continues to prompt until it receives a non-negative value. | **10** · Attempts validation, but stops after a fixed number of negatives, mishandles zero, or proceeds with some rejected values. | **0** · Accepts negative input without validation or cannot proceed with valid input. | Enter `-2`, then `-0.25`, then `0`. The count should be 0. |
+| Minimum coin count in dollars (55) | **55** · Produces the minimum count using quarters, dimes, nickels, and pennies, correctly interpreting the input in dollars. Examples include `0.25 → 1`, `0.30 → 2`, `0.41 → 4`, and `9.75 → 39`. | **35** · Correct on several single-coin and mixed amounts but fails on some valid values. **15** · Correct on at least one positive amount through a meaningful calculation, but fails most representative cases. | **0** · No working coin-count calculation. | Compare the result for `9` and `9.00` (both 36), and check both mixed change and penny remainders. |
+| Last line of output (10) | **10** · Uses `print` to write just the integer count followed by a newline on the last line. | **5** · Prints an identifiable count but uses a different output function or fails the last-line format, for example by adding a label or printing a decimal. | **0** · Does not print a recognizable count. | Check the last line separately from the input prompt. |
